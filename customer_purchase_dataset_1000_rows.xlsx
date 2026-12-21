@@ -1,0 +1,1001 @@
+﻿Customer_ID,Gender,Age,City,Product_Category,Purchase_Date,Quantity,Price,Total_Amount,Payment_Mode,Customer_Name,Region,Product_Name,Order_Status,Ordered date
+CUST0190,Male,26,Delhi,Electronics,2026-09-03,1,1299,1299,UPI,Karthik Reddy,North,Power Bank,Delivered,2026-08-28
+CUST0130,Other,30,Bengaluru,Books,2026-04-09,2,399,798,UPI,Pooja Sharma,South,Business Studies,Processing,2026-04-05
+CUST0088,Male,39,Coimbatore,Electronics,2025-04-15,4,599,2396,Net Banking,Karthik Patel,South,Wireless Mouse,Processing,2025-04-10
+CUST0187,Male,42,Kolkata,Electronics,2026-10-11,3,1299,3897,UPI,Manoj Rao,East,Power Bank,Shipped,2026-10-06
+CUST0198,Male,24,Jaipur,Beauty,2026-10-18,4,299,1196,Debit Card,Divya Kumar,North,Shampoo,Delivered,2026-10-13
+CUST0180,Other,28,Hyderabad,Books,2026-04-25,2,550,1100,Net Banking,Rahul Gupta,South,SQL Guide,Delivered,2026-04-19
+CUST0216,Male,38,Hyderabad,Beauty,2025-08-10,1,299,299,Cash on Delivery,Priya Reddy,South,Shampoo,Delivered,2025-08-05
+CUST0037,Male,65,Surat,Books,2026-08-28,3,299,897,Cash on Delivery,Karthik Patel,West,Novel,Cancelled,2026-08-22
+CUST0036,Male,21,Bhubaneswar,Electronics,2026-12-04,2,1499,2998,Cash on Delivery,Deepak Nair,East,Bluetooth Headphones,Shipped,2026-11-28
+CUST0136,Male,61,Surat,Electronics,2026-10-24,3,1299,3897,Cash on Delivery,Karthik Rao,West,Power Bank,Delivered,2026-10-19
+CUST0001,Male,50,Coimbatore,Electronics,2026-09-19,5,2499,12495,Credit Card,Karthik Rao,South,Smart Watch,Delivered,2026-09-16
+CUST0126,Female,37,Lucknow,Clothing,2026-08-05,2,499,998,Cash on Delivery,Aarav Kumar,North,T-Shirt,Delivered,2026-08-04
+CUST0033,Male,34,Jaipur,Books,2025-08-08,4,299,1196,Cash on Delivery,Isha Rao,North,Novel,Processing,2025-08-05
+CUST0231,Male,33,Guwahati,Clothing,2025-01-25,3,499,1497,UPI,Deepak Nair,East,T-Shirt,Shipped,2025-01-22
+CUST0059,Female,22,Delhi,Books,2026-11-24,3,550,1650,Credit Card,Rahul Sharma,North,SQL Guide,Delivered,2026-11-17
+CUST0201,Male,24,Pune,Electronics,2026-03-16,3,899,2697,UPI,Isha Das,West,USB Keyboard,Delivered,2026-03-10
+CUST0104,Male,30,Delhi,Clothing,2025-05-30,4,1799,7196,Cash on Delivery,Rohan Kumar,North,Sneakers,Delivered,2025-05-24
+CUST0114,Male,59,Chennai,Books,2025-09-02,1,450,450,Cash on Delivery,Nithya Kumar,South,Python Basics,Delivered,2025-08-31
+CUST0232,Female,18,Coimbatore,Beauty,2025-10-26,4,299,1196,Net Banking,Priya Patel,South,Shampoo,Shipped,2025-10-20
+CUST0049,Male,55,Pune,Books,2025-02-28,3,450,1350,Net Banking,Divya Reddy,West,Python Basics,Shipped,2025-02-28
+CUST0246,Male,22,Chennai,Books,2026-02-19,2,450,900,Net Banking,Deepak Kumar,South,Python Basics,Cancelled,2026-02-18
+CUST0159,Other,55,Chennai,Books,2025-09-28,3,299,897,Debit Card,Rahul Das,South,Novel,Shipped,2025-09-25
+CUST0102,Female,38,Hyderabad,Electronics,2026-09-30,4,599,2396,Credit Card,Arjun Iyer,South,Wireless Mouse,Delivered,2026-09-29
+CUST0239,Male,41,Bhubaneswar,Home & Kitchen,2026-07-15,4,399,1596,Net Banking,Sneha Kumar,East,Water Bottle,Shipped,2026-07-11
+CUST0239,Female,25,Lucknow,Electronics,2025-10-10,2,1299,2598,Debit Card,Lakshmi Patel,North,Power Bank,Shipped,2025-10-06
+CUST0130,Male,23,Hyderabad,Beauty,2025-01-09,1,299,299,Debit Card,Isha Iyer,South,Shampoo,Processing,2025-01-04
+CUST0142,Male,25,Coimbatore,Electronics,2025-02-11,5,1499,7495,Credit Card,Kavya Rao,South,Bluetooth Headphones,Shipped,2025-02-06
+CUST0011,Male,40,Pune,Clothing,2026-01-04,1,1299,1299,Credit Card,Divya Singh,West,Jeans,Returned,2025-12-29
+CUST0250,Male,29,Bengaluru,Home & Kitchen,2025-10-03,2,999,1998,UPI,Ananya Das,South,Bedsheet,Processing,2025-10-01
+CUST0220,Male,47,Mumbai,Home & Kitchen,2025-08-17,2,1599,3198,Cash on Delivery,Isha Reddy,West,Cookware Set,Shipped,2025-08-17
+CUST0222,Female,59,Patna,Books,2025-12-06,5,399,1995,Debit Card,Rahul Iyer,East,Business Studies,Delivered,2025-12-06
+CUST0010,Female,40,Hyderabad,Home & Kitchen,2026-06-09,5,999,4995,Net Banking,Lakshmi Gupta,South,Bedsheet,Delivered,2026-06-08
+CUST0012,Other,52,Hyderabad,Clothing,2025-03-18,4,899,3596,UPI,Kavya Sharma,South,Kurti,Shipped,2025-03-13
+CUST0171,Female,62,Patna,Home & Kitchen,2025-07-22,2,549,1098,Cash on Delivery,Kavya Singh,East,Storage Box,Shipped,2025-07-16
+CUST0104,Female,36,Hyderabad,Clothing,2026-09-19,5,1999,9995,Cash on Delivery,Nithya Sharma,South,Jacket,Delivered,2026-09-14
+CUST0204,Female,50,Coimbatore,Books,2025-09-02,1,699,699,Credit Card,Ananya Kumar,South,Data Analytics,Delivered,2025-08-29
+CUST0012,Other,22,Chennai,Beauty,2025-07-25,5,499,2495,Credit Card,Meena Nair,South,Sunscreen,Delivered,2025-07-19
+CUST0229,Male,29,Chennai,Books,2026-07-28,1,399,399,UPI,Lakshmi Das,South,Business Studies,Cancelled,2026-07-25
+CUST0206,Other,56,Pune,Home & Kitchen,2026-06-07,5,999,4995,Net Banking,Manoj Rao,West,Bedsheet,Processing,2026-06-01
+CUST0191,Female,33,Pune,Home & Kitchen,2026-10-07,4,549,2196,UPI,Isha Nair,West,Storage Box,Delivered,2026-10-04
+CUST0070,Other,23,Bhubaneswar,Clothing,2026-01-30,2,1299,2598,UPI,Rohan Singh,East,Jeans,Processing,2026-01-28
+CUST0085,Female,21,Surat,Clothing,2026-08-22,4,1999,7996,Net Banking,Nithya Nair,West,Jacket,Cancelled,2026-08-22
+CUST0002,Female,44,Surat,Books,2025-08-21,5,299,1495,Cash on Delivery,Sneha Iyer,West,Novel,Delivered,2025-08-14
+CUST0100,Other,28,Mumbai,Beauty,2026-07-01,5,399,1995,Net Banking,Rohan Das,West,Moisturizer,Cancelled,2026-07-01
+CUST0165,Female,29,Delhi,Electronics,2025-12-05,4,2499,9996,Debit Card,Kavya Patel,North,Smart Watch,Delivered,2025-12-02
+CUST0193,Male,48,Ahmedabad,Electronics,2025-12-28,1,1299,1299,UPI,Kavya Iyer,West,Power Bank,Shipped,2025-12-25
+CUST0052,Male,33,Jaipur,Clothing,2026-08-04,1,1999,1999,Debit Card,Aarav Gupta,North,Jacket,Delivered,2026-08-01
+CUST0156,Male,37,Bhubaneswar,Electronics,2025-11-22,1,1299,1299,Credit Card,Pooja Kumar,East,Power Bank,Delivered,2025-11-16
+CUST0027,Male,54,Jaipur,Electronics,2026-03-20,5,2499,12495,Debit Card,Divya Gupta,North,Smart Watch,Delivered,2026-03-15
+CUST0211,Female,41,Chandigarh,Beauty,2025-07-04,4,399,1596,Net Banking,Isha Kumar,North,Moisturizer,Shipped,2025-06-30
+CUST0112,Female,33,Surat,Electronics,2025-09-14,4,2499,9996,Cash on Delivery,Varun Iyer,West,Smart Watch,Shipped,2025-09-07
+CUST0127,Female,31,Kolkata,Home & Kitchen,2025-10-18,3,1599,4797,Net Banking,Rohan Patel,East,Cookware Set,Shipped,2025-10-14
+CUST0062,Other,33,Chennai,Beauty,2025-01-19,4,499,1996,Cash on Delivery,Kavya Nair,South,Sunscreen,Delivered,2025-01-18
+CUST0170,Female,53,Hyderabad,Books,2026-07-23,4,699,2796,Cash on Delivery,Varun Singh,South,Data Analytics,Delivered,2026-07-18
+CUST0065,Other,30,Patna,Home & Kitchen,2025-07-12,5,2899,14495,Cash on Delivery,Meena Kumar,East,Mixer Grinder,Delivered,2025-07-09
+CUST0026,Male,41,Patna,Clothing,2026-07-03,1,899,899,UPI,Vikram Iyer,East,Kurti,Delivered,2026-07-01
+CUST0164,Male,54,Bhubaneswar,Home & Kitchen,2026-04-02,4,999,3996,UPI,Isha Kumar,East,Bedsheet,Delivered,2026-03-28
+CUST0030,Female,22,Guwahati,Books,2025-06-06,2,450,900,Credit Card,Rahul Das,East,Python Basics,Delivered,2025-06-02
+CUST0156,Male,51,Chandigarh,Beauty,2025-11-07,4,499,1996,Net Banking,Pooja Gupta,North,Sunscreen,Delivered,2025-11-01
+CUST0243,Female,60,Delhi,Electronics,2025-06-28,2,1499,2998,Cash on Delivery,Vikram Reddy,North,Bluetooth Headphones,Delivered,2025-06-27
+CUST0075,Female,63,Surat,Home & Kitchen,2025-09-01,1,999,999,Net Banking,Priya Reddy,West,Bedsheet,Processing,2025-08-28
+CUST0030,Other,27,Coimbatore,Home & Kitchen,2025-03-05,1,399,399,Net Banking,Nithya Reddy,South,Water Bottle,Processing,2025-03-03
+CUST0032,Other,43,Guwahati,Home & Kitchen,2026-05-28,5,549,2745,UPI,Manoj Iyer,East,Storage Box,Delivered,2026-05-21
+CUST0155,Male,32,Ahmedabad,Books,2026-11-24,1,299,299,Credit Card,Karthik Sharma,West,Novel,Shipped,2026-11-20
+CUST0235,Other,45,Surat,Beauty,2025-12-29,4,249,996,UPI,Karthik Patel,West,Face Wash,Delivered,2025-12-23
+CUST0106,Other,43,Hyderabad,Books,2025-04-06,4,450,1800,UPI,Isha Iyer,South,Python Basics,Delivered,2025-04-01
+CUST0169,Female,21,Mumbai,Clothing,2026-10-07,3,1799,5397,UPI,Nithya Nair,West,Sneakers,Shipped,2026-09-30
+CUST0141,Female,62,Hyderabad,Beauty,2026-10-11,1,249,249,Debit Card,Arjun Iyer,South,Face Wash,Processing,2026-10-08
+CUST0024,Female,25,Chandigarh,Clothing,2026-06-10,3,1999,5997,Cash on Delivery,Meena Kumar,North,Jacket,Delivered,2026-06-06
+CUST0117,Female,30,Pune,Books,2025-03-17,2,299,598,Cash on Delivery,Nithya Patel,West,Novel,Processing,2025-03-13
+CUST0211,Other,37,Patna,Books,2025-06-09,4,299,1196,Debit Card,Aarav Iyer,East,Novel,Delivered,2025-06-02
+CUST0117,Other,33,Guwahati,Books,2026-02-25,2,399,798,Cash on Delivery,Rohan Reddy,East,Business Studies,Delivered,2026-02-25
+CUST0170,Male,26,Surat,Books,2025-04-20,3,299,897,Cash on Delivery,Arjun Nair,West,Novel,Delivered,2025-04-13
+CUST0105,Female,34,Jaipur,Home & Kitchen,2026-10-29,4,549,2196,Net Banking,Arjun Kumar,North,Storage Box,Cancelled,2026-10-28
+CUST0161,Male,57,Ahmedabad,Electronics,2025-08-22,3,1499,4497,UPI,Isha Rao,West,Bluetooth Headphones,Delivered,2025-08-21
+CUST0043,Male,38,Chandigarh,Electronics,2026-01-25,3,2499,7497,Net Banking,Divya Sharma,North,Smart Watch,Delivered,2026-01-19
+CUST0044,Other,42,Pune,Books,2026-08-23,4,550,2200,Debit Card,Ananya Kumar,West,SQL Guide,Delivered,2026-08-21
+CUST0171,Female,61,Ahmedabad,Books,2026-04-03,1,550,550,Debit Card,Aarav Nair,West,SQL Guide,Returned,2026-03-29
+CUST0117,Female,48,Ahmedabad,Electronics,2026-08-14,4,1499,5996,Debit Card,Divya Reddy,West,Bluetooth Headphones,Shipped,2026-08-09
+CUST0071,Other,65,Chandigarh,Electronics,2025-10-24,4,1299,5196,Debit Card,Aarav Gupta,North,Power Bank,Shipped,2025-10-21
+CUST0159,Other,24,Bengaluru,Electronics,2025-02-09,4,2499,9996,UPI,Karthik Patel,South,Smart Watch,Processing,2025-02-04
+CUST0192,Male,26,Patna,Books,2026-06-02,5,699,3495,Debit Card,Kavya Patel,East,Data Analytics,Processing,2026-05-29
+CUST0192,Female,22,Ahmedabad,Clothing,2026-07-30,4,1299,5196,Cash on Delivery,Rohan Kumar,West,Jeans,Delivered,2026-07-25
+CUST0138,Female,61,Lucknow,Home & Kitchen,2026-10-21,4,549,2196,Credit Card,Lakshmi Nair,North,Storage Box,Delivered,2026-10-16
+CUST0159,Other,32,Mumbai,Electronics,2026-11-02,3,899,2697,UPI,Nithya Singh,West,USB Keyboard,Delivered,2026-10-27
+CUST0127,Male,52,Lucknow,Clothing,2026-01-21,4,1999,7996,Credit Card,Lakshmi Kumar,North,Jacket,Shipped,2026-01-15
+CUST0214,Female,35,Mumbai,Electronics,2026-04-07,2,2499,4998,Debit Card,Isha Gupta,West,Smart Watch,Returned,2026-03-31
+CUST0140,Female,35,Lucknow,Clothing,2025-04-07,4,499,1996,Net Banking,Sneha Sharma,North,T-Shirt,Shipped,2025-04-04
+CUST0202,Male,54,Delhi,Clothing,2025-08-04,5,499,2495,Credit Card,Rohan Reddy,North,T-Shirt,Processing,2025-08-01
+CUST0202,Female,27,Bhubaneswar,Clothing,2025-06-29,3,1799,5397,UPI,Pooja Sharma,East,Sneakers,Shipped,2025-06-28
+CUST0092,Female,19,Chennai,Clothing,2025-05-16,1,899,899,UPI,Meena Gupta,South,Kurti,Delivered,2025-05-10
+CUST0200,Other,24,Surat,Beauty,2026-09-22,2,1199,2398,Net Banking,Sneha Rao,West,Perfume,Processing,2026-09-22
+CUST0165,Female,43,Guwahati,Beauty,2026-04-01,4,249,996,Debit Card,Aarav Sharma,East,Face Wash,Cancelled,2026-03-31
+CUST0033,Other,55,Chennai,Books,2026-09-08,4,699,2796,Net Banking,Karthik Gupta,South,Data Analytics,Delivered,2026-09-04
+CUST0204,Other,31,Mumbai,Beauty,2026-03-05,2,499,998,Cash on Delivery,Lakshmi Rao,West,Sunscreen,Processing,2026-02-28
+CUST0081,Other,34,Mumbai,Home & Kitchen,2025-03-11,4,399,1596,UPI,Kavya Singh,West,Water Bottle,Processing,2025-03-10
+CUST0191,Other,21,Mumbai,Books,2025-12-05,5,299,1495,Cash on Delivery,Sneha Patel,West,Novel,Delivered,2025-12-04
+CUST0154,Male,54,Lucknow,Books,2026-11-11,2,550,1100,UPI,Divya Singh,North,SQL Guide,Delivered,2026-11-04
+CUST0030,Male,45,Patna,Books,2026-11-23,5,299,1495,Debit Card,Karthik Gupta,East,Novel,Shipped,2026-11-23
+CUST0070,Female,18,Jaipur,Clothing,2026-11-11,5,1299,6495,UPI,Divya Singh,North,Jeans,Delivered,2026-11-05
+CUST0097,Female,28,Jaipur,Home & Kitchen,2026-08-06,3,1599,4797,Credit Card,Kavya Nair,North,Cookware Set,Cancelled,2026-08-05
+CUST0173,Female,60,Chennai,Beauty,2026-04-04,5,499,2495,Net Banking,Rahul Iyer,South,Sunscreen,Delivered,2026-03-29
+CUST0111,Other,61,Lucknow,Books,2026-11-19,5,399,1995,Cash on Delivery,Lakshmi Iyer,North,Business Studies,Delivered,2026-11-15
+CUST0053,Male,34,Delhi,Home & Kitchen,2025-01-15,1,1599,1599,Credit Card,Divya Reddy,North,Cookware Set,Processing,2025-01-08
+CUST0137,Other,60,Coimbatore,Home & Kitchen,2025-02-19,4,2899,11596,UPI,Meena Rao,South,Mixer Grinder,Delivered,2025-02-13
+CUST0147,Female,25,Guwahati,Beauty,2025-07-02,3,249,747,Debit Card,Sanjay Das,East,Face Wash,Processing,2025-06-25
+CUST0217,Female,55,Chandigarh,Beauty,2026-02-14,1,1199,1199,Credit Card,Lakshmi Reddy,North,Perfume,Processing,2026-02-10
+CUST0020,Other,50,Bhubaneswar,Clothing,2026-10-25,3,899,2697,Credit Card,Deepak Kumar,East,Kurti,Delivered,2026-10-23
+CUST0045,Other,22,Bhubaneswar,Clothing,2026-08-08,4,1999,7996,Net Banking,Pooja Patel,East,Jacket,Shipped,2026-08-01
+CUST0039,Female,46,Patna,Home & Kitchen,2025-03-04,5,1599,7995,Debit Card,Manoj Kumar,East,Cookware Set,Delivered,2025-02-27
+CUST0010,Female,22,Surat,Electronics,2026-06-10,5,1299,6495,Net Banking,Priya Singh,West,Power Bank,Delivered,2026-06-04
+CUST0233,Female,56,Chandigarh,Beauty,2025-03-12,2,1199,2398,Debit Card,Varun Reddy,North,Perfume,Delivered,2025-03-05
+CUST0011,Female,51,Jaipur,Books,2026-01-13,2,299,598,Cash on Delivery,Meena Nair,North,Novel,Cancelled,2026-01-08
+CUST0174,Other,59,Ahmedabad,Home & Kitchen,2025-04-13,3,2899,8697,Net Banking,Pooja Sharma,West,Mixer Grinder,Delivered,2025-04-07
+CUST0021,Female,37,Hyderabad,Beauty,2025-04-01,5,399,1995,Debit Card,Varun Patel,South,Moisturizer,Shipped,2025-03-28
+CUST0166,Female,19,Chennai,Home & Kitchen,2025-08-13,2,1599,3198,Cash on Delivery,Kavya Rao,South,Cookware Set,Cancelled,2025-08-08
+CUST0036,Female,24,Bengaluru,Books,2025-02-13,5,299,1495,Net Banking,Arjun Kumar,South,Novel,Cancelled,2025-02-08
+CUST0040,Other,57,Coimbatore,Clothing,2026-03-02,1,1999,1999,Credit Card,Ananya Patel,South,Jacket,Shipped,2026-02-25
+CUST0193,Other,33,Ahmedabad,Home & Kitchen,2026-01-19,2,999,1998,Debit Card,Manoj Reddy,West,Bedsheet,Delivered,2026-01-12
+CUST0248,Other,26,Surat,Home & Kitchen,2026-01-17,4,2899,11596,Net Banking,Ananya Reddy,West,Mixer Grinder,Processing,2026-01-16
+CUST0022,Female,50,Lucknow,Clothing,2025-08-23,1,1999,1999,UPI,Ananya Iyer,North,Jacket,Cancelled,2025-08-16
+CUST0102,Male,42,Mumbai,Electronics,2025-02-03,2,2499,4998,Debit Card,Deepak Singh,West,Smart Watch,Cancelled,2025-01-29
+CUST0010,Other,26,Bengaluru,Beauty,2025-01-07,5,499,2495,Credit Card,Divya Nair,South,Sunscreen,Delivered,2025-01-06
+CUST0029,Female,25,Coimbatore,Electronics,2026-10-24,4,1499,5996,Cash on Delivery,Divya Reddy,South,Bluetooth Headphones,Delivered,2026-10-17
+CUST0184,Female,18,Jaipur,Books,2026-08-14,2,699,1398,UPI,Arjun Iyer,North,Data Analytics,Delivered,2026-08-08
+CUST0245,Other,50,Kolkata,Books,2026-04-27,4,450,1800,Debit Card,Deepak Rao,East,Python Basics,Shipped,2026-04-27
+CUST0092,Male,64,Kolkata,Electronics,2025-05-17,3,1299,3897,Debit Card,Rahul Singh,East,Power Bank,Delivered,2025-05-17
+CUST0179,Male,22,Coimbatore,Beauty,2025-07-26,3,249,747,UPI,Isha Patel,South,Face Wash,Processing,2025-07-26
+CUST0132,Female,34,Patna,Electronics,2026-01-01,3,1499,4497,Debit Card,Sanjay Rao,East,Bluetooth Headphones,Cancelled,2026-01-01
+CUST0205,Female,65,Kolkata,Beauty,2025-07-18,3,499,1497,Debit Card,Sneha Das,East,Sunscreen,Shipped,2025-07-11
+CUST0187,Female,56,Kolkata,Clothing,2025-11-26,3,1799,5397,Debit Card,Kavya Kumar,East,Sneakers,Delivered,2025-11-25
+CUST0155,Other,46,Guwahati,Home & Kitchen,2026-01-03,1,999,999,UPI,Kavya Patel,East,Bedsheet,Delivered,2025-12-28
+CUST0094,Male,27,Chandigarh,Books,2025-05-11,1,399,399,Debit Card,Deepak Patel,North,Business Studies,Delivered,2025-05-10
+CUST0244,Other,27,Guwahati,Beauty,2026-04-01,3,299,897,Net Banking,Varun Sharma,East,Shampoo,Shipped,2026-03-31
+CUST0081,Male,19,Guwahati,Clothing,2026-02-02,5,1999,9995,Debit Card,Karthik Reddy,East,Jacket,Delivered,2026-02-01
+CUST0157,Male,25,Pune,Clothing,2025-07-03,4,499,1996,Debit Card,Divya Nair,West,T-Shirt,Returned,2025-06-26
+CUST0141,Female,28,Kolkata,Clothing,2025-08-19,5,899,4495,Credit Card,Nithya Iyer,East,Kurti,Returned,2025-08-18
+CUST0007,Other,41,Coimbatore,Beauty,2026-09-20,2,1199,2398,Cash on Delivery,Sneha Rao,South,Perfume,Delivered,2026-09-19
+CUST0197,Male,26,Surat,Home & Kitchen,2026-04-28,4,2899,11596,Net Banking,Kavya Gupta,West,Mixer Grinder,Delivered,2026-04-23
+CUST0111,Male,51,Bengaluru,Clothing,2025-06-20,2,899,1798,Credit Card,Deepak Sharma,South,Kurti,Cancelled,2025-06-15
+CUST0217,Male,58,Patna,Books,2026-10-07,2,699,1398,UPI,Rahul Iyer,East,Data Analytics,Shipped,2026-10-03
+CUST0044,Female,54,Bengaluru,Electronics,2025-02-20,1,599,599,Net Banking,Pooja Gupta,South,Wireless Mouse,Shipped,2025-02-16
+CUST0128,Other,37,Mumbai,Beauty,2025-11-08,4,399,1596,UPI,Nithya Iyer,West,Moisturizer,Delivered,2025-11-01
+CUST0107,Male,39,Coimbatore,Books,2025-11-28,3,550,1650,Credit Card,Isha Nair,South,SQL Guide,Returned,2025-11-23
+CUST0082,Male,35,Kolkata,Beauty,2025-04-10,2,399,798,Cash on Delivery,Meena Nair,East,Moisturizer,Delivered,2025-04-10
+CUST0247,Other,64,Pune,Home & Kitchen,2026-06-02,2,399,798,Debit Card,Ananya Singh,West,Water Bottle,Delivered,2026-05-26
+CUST0024,Female,33,Mumbai,Clothing,2025-02-19,3,1799,5397,Net Banking,Sanjay Rao,West,Sneakers,Delivered,2025-02-19
+CUST0138,Female,26,Ahmedabad,Home & Kitchen,2026-01-10,4,1599,6396,Net Banking,Aarav Kumar,West,Cookware Set,Delivered,2026-01-10
+CUST0142,Female,50,Hyderabad,Beauty,2026-10-02,3,1199,3597,UPI,Divya Kumar,South,Perfume,Delivered,2026-10-01
+CUST0204,Female,27,Ahmedabad,Clothing,2026-02-16,5,1799,8995,Credit Card,Rohan Rao,West,Sneakers,Delivered,2026-02-16
+CUST0133,Other,50,Guwahati,Clothing,2025-11-25,5,899,4495,Net Banking,Manoj Patel,East,Kurti,Delivered,2025-11-23
+CUST0130,Female,63,Patna,Books,2025-01-23,4,699,2796,UPI,Deepak Rao,East,Data Analytics,Delivered,2025-01-18
+CUST0204,Female,34,Ahmedabad,Books,2025-03-01,2,299,598,Net Banking,Aarav Gupta,West,Novel,Delivered,2025-02-22
+CUST0211,Other,62,Pune,Electronics,2026-04-02,1,1499,1499,Cash on Delivery,Meena Sharma,West,Bluetooth Headphones,Delivered,2026-03-28
+CUST0129,Other,64,Coimbatore,Electronics,2025-08-06,5,1499,7495,Cash on Delivery,Pooja Nair,South,Bluetooth Headphones,Returned,2025-08-01
+CUST0245,Other,39,Ahmedabad,Books,2026-09-24,3,699,2097,Credit Card,Ananya Nair,West,Data Analytics,Delivered,2026-09-17
+CUST0058,Other,31,Patna,Beauty,2025-12-28,4,299,1196,Net Banking,Divya Iyer,East,Shampoo,Delivered,2025-12-24
+CUST0210,Female,20,Surat,Home & Kitchen,2026-04-02,3,2899,8697,Credit Card,Sneha Patel,West,Mixer Grinder,Processing,2026-03-29
+CUST0239,Male,24,Hyderabad,Books,2025-09-06,2,299,598,Net Banking,Nithya Iyer,South,Novel,Shipped,2025-09-06
+CUST0014,Female,63,Bengaluru,Beauty,2025-01-08,2,249,498,Cash on Delivery,Lakshmi Das,South,Face Wash,Delivered,2025-01-06
+CUST0194,Female,59,Pune,Electronics,2025-08-26,5,599,2995,Credit Card,Divya Singh,West,Wireless Mouse,Cancelled,2025-08-26
+CUST0240,Female,29,Pune,Home & Kitchen,2025-11-03,1,2899,2899,Debit Card,Priya Das,West,Mixer Grinder,Cancelled,2025-11-02
+CUST0165,Female,26,Guwahati,Books,2025-07-18,3,399,1197,Cash on Delivery,Nithya Rao,East,Business Studies,Delivered,2025-07-17
+CUST0004,Other,61,Bhubaneswar,Clothing,2026-10-23,5,1299,6495,Net Banking,Rohan Iyer,East,Jeans,Processing,2026-10-17
+CUST0103,Male,48,Kolkata,Home & Kitchen,2025-10-01,1,399,399,Debit Card,Lakshmi Patel,East,Water Bottle,Delivered,2025-09-25
+CUST0150,Female,59,Patna,Home & Kitchen,2026-11-16,1,399,399,Credit Card,Varun Sharma,East,Water Bottle,Delivered,2026-11-15
+CUST0177,Female,57,Ahmedabad,Clothing,2026-05-07,2,1299,2598,Net Banking,Lakshmi Iyer,West,Jeans,Delivered,2026-05-05
+CUST0180,Other,60,Guwahati,Clothing,2025-04-01,5,1299,6495,Debit Card,Nithya Nair,East,Jeans,Delivered,2025-03-25
+CUST0016,Male,54,Delhi,Books,2025-12-09,2,550,1100,Credit Card,Nithya Rao,North,SQL Guide,Delivered,2025-12-02
+CUST0231,Male,47,Mumbai,Clothing,2026-04-13,4,1799,7196,Debit Card,Deepak Nair,West,Sneakers,Shipped,2026-04-13
+CUST0066,Other,22,Chandigarh,Electronics,2025-03-07,3,899,2697,UPI,Aarav Reddy,North,USB Keyboard,Cancelled,2025-03-07
+CUST0074,Male,59,Mumbai,Beauty,2026-04-11,4,299,1196,Net Banking,Kavya Patel,West,Shampoo,Delivered,2026-04-05
+CUST0031,Female,51,Hyderabad,Clothing,2025-01-28,1,1299,1299,Net Banking,Ananya Rao,South,Jeans,Delivered,2025-01-24
+CUST0211,Female,40,Surat,Clothing,2025-04-26,2,899,1798,Cash on Delivery,Meena Reddy,West,Kurti,Processing,2025-04-26
+CUST0053,Other,20,Jaipur,Beauty,2025-09-08,1,1199,1199,Credit Card,Rahul Kumar,North,Perfume,Delivered,2025-09-08
+CUST0036,Male,64,Chennai,Books,2026-09-10,5,699,3495,Credit Card,Deepak Iyer,South,Data Analytics,Delivered,2026-09-05
+CUST0077,Other,55,Coimbatore,Clothing,2026-05-23,5,1999,9995,Cash on Delivery,Karthik Sharma,South,Jacket,Returned,2026-05-23
+CUST0105,Female,29,Guwahati,Books,2025-08-23,2,399,798,Credit Card,Arjun Iyer,East,Business Studies,Cancelled,2025-08-19
+CUST0144,Other,51,Mumbai,Clothing,2025-09-22,2,1999,3998,UPI,Kavya Das,West,Jacket,Delivered,2025-09-19
+CUST0024,Male,35,Ahmedabad,Beauty,2025-02-11,5,1199,5995,Net Banking,Nithya Reddy,West,Perfume,Delivered,2025-02-10
+CUST0054,Male,31,Coimbatore,Clothing,2025-09-09,4,499,1996,Credit Card,Rohan Iyer,South,T-Shirt,Delivered,2025-09-06
+CUST0098,Other,40,Patna,Home & Kitchen,2026-06-17,3,1599,4797,Cash on Delivery,Manoj Rao,East,Cookware Set,Delivered,2026-06-10
+CUST0095,Male,54,Bhubaneswar,Clothing,2025-10-01,1,1299,1299,Credit Card,Rohan Das,East,Jeans,Delivered,2025-09-25
+CUST0098,Female,53,Bhubaneswar,Home & Kitchen,2026-10-27,4,1599,6396,Debit Card,Varun Reddy,East,Cookware Set,Delivered,2026-10-20
+CUST0185,Male,52,Bengaluru,Electronics,2025-03-18,1,1299,1299,Cash on Delivery,Nithya Nair,South,Power Bank,Processing,2025-03-18
+CUST0018,Male,50,Bengaluru,Beauty,2026-10-02,1,299,299,UPI,Arjun Sharma,South,Shampoo,Shipped,2026-09-25
+CUST0004,Other,35,Chandigarh,Books,2026-06-05,1,699,699,Credit Card,Aarav Rao,North,Data Analytics,Processing,2026-05-30
+CUST0135,Male,57,Delhi,Books,2025-10-07,3,699,2097,Cash on Delivery,Arjun Reddy,North,Data Analytics,Delivered,2025-10-01
+CUST0179,Other,23,Pune,Electronics,2026-01-30,4,599,2396,UPI,Meena Iyer,West,Wireless Mouse,Shipped,2026-01-24
+CUST0022,Other,39,Jaipur,Books,2025-02-16,5,450,2250,Net Banking,Isha Das,North,Python Basics,Delivered,2025-02-13
+CUST0012,Other,54,Ahmedabad,Electronics,2025-01-20,3,1499,4497,Cash on Delivery,Rahul Iyer,West,Bluetooth Headphones,Shipped,2025-01-17
+CUST0042,Other,42,Lucknow,Books,2025-05-25,4,699,2796,Debit Card,Varun Reddy,North,Data Analytics,Delivered,2025-05-24
+CUST0112,Female,56,Delhi,Books,2025-12-01,4,299,1196,Cash on Delivery,Meena Kumar,North,Novel,Shipped,2025-12-01
+CUST0092,Female,29,Pune,Books,2026-09-30,1,399,399,UPI,Nithya Das,West,Business Studies,Processing,2026-09-26
+CUST0040,Other,42,Lucknow,Home & Kitchen,2025-04-04,1,1599,1599,Cash on Delivery,Sanjay Patel,North,Cookware Set,Cancelled,2025-04-04
+CUST0027,Male,45,Patna,Beauty,2026-06-15,5,1199,5995,UPI,Arjun Kumar,East,Perfume,Delivered,2026-06-09
+CUST0153,Female,18,Kolkata,Home & Kitchen,2025-03-31,4,999,3996,Credit Card,Pooja Singh,East,Bedsheet,Shipped,2025-03-28
+CUST0036,Female,49,Pune,Clothing,2026-03-26,2,499,998,Cash on Delivery,Karthik Iyer,West,T-Shirt,Delivered,2026-03-22
+CUST0065,Other,57,Lucknow,Clothing,2025-05-23,1,1999,1999,Cash on Delivery,Meena Nair,North,Jacket,Delivered,2025-05-19
+CUST0206,Female,45,Guwahati,Books,2025-11-28,3,550,1650,Credit Card,Rohan Nair,East,SQL Guide,Delivered,2025-11-25
+CUST0075,Male,38,Ahmedabad,Beauty,2026-01-10,4,299,1196,Credit Card,Isha Gupta,West,Shampoo,Cancelled,2026-01-09
+CUST0244,Female,36,Chennai,Electronics,2025-05-27,4,899,3596,Credit Card,Manoj Reddy,South,USB Keyboard,Delivered,2025-05-23
+CUST0019,Female,55,Surat,Beauty,2026-03-05,5,1199,5995,Debit Card,Manoj Gupta,West,Perfume,Processing,2026-03-05
+CUST0197,Male,59,Delhi,Books,2026-10-29,5,450,2250,Debit Card,Meena Singh,North,Python Basics,Returned,2026-10-23
+CUST0003,Male,50,Mumbai,Books,2026-08-16,5,299,1495,Cash on Delivery,Lakshmi Iyer,West,Novel,Delivered,2026-08-13
+CUST0089,Male,36,Pune,Beauty,2025-05-31,1,249,249,Cash on Delivery,Aarav Nair,West,Face Wash,Delivered,2025-05-26
+CUST0090,Female,64,Coimbatore,Beauty,2025-11-04,1,299,299,UPI,Isha Kumar,South,Shampoo,Processing,2025-11-04
+CUST0166,Other,33,Lucknow,Books,2025-06-18,5,550,2750,Cash on Delivery,Lakshmi Patel,North,SQL Guide,Shipped,2025-06-13
+CUST0162,Other,60,Coimbatore,Beauty,2026-09-24,1,499,499,Cash on Delivery,Ananya Patel,South,Sunscreen,Delivered,2026-09-21
+CUST0181,Female,63,Mumbai,Electronics,2026-07-06,1,1299,1299,Credit Card,Vikram Reddy,West,Power Bank,Delivered,2026-07-04
+CUST0068,Other,38,Mumbai,Books,2026-02-07,5,399,1995,Cash on Delivery,Isha Rao,West,Business Studies,Delivered,2026-02-06
+CUST0236,Male,61,Hyderabad,Clothing,2025-09-06,1,899,899,Debit Card,Pooja Gupta,South,Kurti,Delivered,2025-09-02
+CUST0108,Other,42,Coimbatore,Beauty,2026-10-15,4,399,1596,Cash on Delivery,Pooja Patel,South,Moisturizer,Shipped,2026-10-13
+CUST0048,Other,21,Bhubaneswar,Home & Kitchen,2025-05-23,4,2899,11596,Net Banking,Rohan Nair,East,Mixer Grinder,Processing,2025-05-20
+CUST0176,Other,46,Surat,Beauty,2026-08-02,1,399,399,Credit Card,Isha Das,West,Moisturizer,Processing,2026-08-02
+CUST0071,Female,28,Kolkata,Beauty,2026-07-18,4,1199,4796,Debit Card,Meena Rao,East,Perfume,Shipped,2026-07-17
+CUST0195,Male,45,Kolkata,Electronics,2025-02-10,3,1499,4497,UPI,Manoj Rao,East,Bluetooth Headphones,Delivered,2025-02-03
+CUST0199,Other,55,Mumbai,Home & Kitchen,2025-06-21,4,549,2196,Credit Card,Meena Reddy,West,Storage Box,Processing,2025-06-19
+CUST0137,Other,28,Lucknow,Home & Kitchen,2026-08-14,3,1599,4797,Net Banking,Karthik Gupta,North,Cookware Set,Returned,2026-08-10
+CUST0247,Female,59,Jaipur,Clothing,2025-06-04,2,1299,2598,Cash on Delivery,Kavya Sharma,North,Jeans,Processing,2025-05-30
+CUST0148,Female,46,Pune,Electronics,2026-06-16,4,599,2396,Debit Card,Karthik Das,West,Wireless Mouse,Shipped,2026-06-12
+CUST0084,Other,23,Surat,Beauty,2026-07-08,1,299,299,Cash on Delivery,Varun Sharma,West,Shampoo,Delivered,2026-07-02
+CUST0069,Female,53,Coimbatore,Books,2026-05-17,5,550,2750,UPI,Rohan Iyer,South,SQL Guide,Cancelled,2026-05-12
+CUST0161,Male,28,Delhi,Beauty,2026-03-18,1,499,499,Credit Card,Manoj Sharma,North,Sunscreen,Returned,2026-03-15
+CUST0224,Other,41,Bhubaneswar,Home & Kitchen,2026-11-14,3,2899,8697,Debit Card,Karthik Kumar,East,Mixer Grinder,Delivered,2026-11-12
+CUST0168,Male,31,Coimbatore,Beauty,2026-09-03,2,249,498,Cash on Delivery,Rahul Kumar,South,Face Wash,Delivered,2026-08-31
+CUST0179,Female,62,Delhi,Clothing,2025-08-29,1,1999,1999,UPI,Rohan Kumar,North,Jacket,Delivered,2025-08-23
+CUST0095,Female,26,Lucknow,Clothing,2026-07-31,5,499,2495,Credit Card,Divya Patel,North,T-Shirt,Shipped,2026-07-31
+CUST0185,Female,57,Ahmedabad,Beauty,2025-04-15,1,399,399,Net Banking,Vikram Patel,West,Moisturizer,Processing,2025-04-13
+CUST0247,Male,33,Ahmedabad,Home & Kitchen,2026-07-25,2,2899,5798,UPI,Kavya Singh,West,Mixer Grinder,Processing,2026-07-21
+CUST0133,Male,65,Bhubaneswar,Beauty,2025-09-10,1,299,299,Credit Card,Pooja Rao,East,Shampoo,Delivered,2025-09-03
+CUST0136,Female,26,Mumbai,Beauty,2026-01-12,4,1199,4796,UPI,Aarav Singh,West,Perfume,Processing,2026-01-10
+CUST0004,Male,21,Delhi,Beauty,2026-10-12,3,1199,3597,Cash on Delivery,Karthik Reddy,North,Perfume,Delivered,2026-10-06
+CUST0072,Male,50,Jaipur,Clothing,2025-12-07,5,1299,6495,UPI,Rahul Iyer,North,Jeans,Shipped,2025-12-01
+CUST0187,Male,23,Guwahati,Beauty,2026-09-19,4,249,996,Credit Card,Meena Sharma,East,Face Wash,Delivered,2026-09-19
+CUST0182,Male,49,Delhi,Home & Kitchen,2025-09-25,5,549,2745,Debit Card,Arjun Sharma,North,Storage Box,Delivered,2025-09-23
+CUST0086,Other,22,Delhi,Home & Kitchen,2026-05-31,1,549,549,UPI,Kavya Iyer,North,Storage Box,Delivered,2026-05-24
+CUST0095,Male,54,Pune,Electronics,2025-01-03,5,1499,7495,UPI,Ananya Iyer,West,Bluetooth Headphones,Cancelled,2025-01-03
+CUST0121,Male,29,Chennai,Electronics,2025-08-23,4,1299,5196,Debit Card,Sneha Das,South,Power Bank,Delivered,2025-08-18
+CUST0147,Other,61,Kolkata,Electronics,2026-06-13,2,1499,2998,UPI,Sneha Kumar,East,Bluetooth Headphones,Returned,2026-06-13
+CUST0199,Male,53,Ahmedabad,Beauty,2025-07-29,3,249,747,Debit Card,Divya Singh,West,Face Wash,Shipped,2025-07-25
+CUST0095,Male,64,Coimbatore,Books,2025-01-13,2,550,1100,Net Banking,Varun Nair,South,SQL Guide,Delivered,2025-01-07
+CUST0244,Other,42,Kolkata,Home & Kitchen,2026-06-30,2,2899,5798,UPI,Rohan Sharma,East,Mixer Grinder,Delivered,2026-06-27
+CUST0024,Other,44,Hyderabad,Home & Kitchen,2026-08-19,1,999,999,Cash on Delivery,Priya Reddy,South,Bedsheet,Delivered,2026-08-18
+CUST0112,Female,34,Delhi,Home & Kitchen,2025-11-29,3,999,2997,UPI,Arjun Reddy,North,Bedsheet,Delivered,2025-11-22
+CUST0200,Male,24,Bengaluru,Clothing,2025-11-24,4,1999,7996,Debit Card,Varun Kumar,South,Jacket,Delivered,2025-11-18
+CUST0079,Male,23,Coimbatore,Clothing,2025-02-14,5,899,4495,Debit Card,Manoj Iyer,South,Kurti,Processing,2025-02-11
+CUST0183,Female,50,Chennai,Electronics,2025-06-28,3,2499,7497,Cash on Delivery,Meena Singh,South,Smart Watch,Returned,2025-06-28
+CUST0119,Male,18,Chennai,Electronics,2025-07-28,2,1499,2998,UPI,Lakshmi Patel,South,Bluetooth Headphones,Delivered,2025-07-22
+CUST0006,Other,46,Kolkata,Clothing,2025-05-06,3,499,1497,UPI,Rahul Reddy,East,T-Shirt,Cancelled,2025-05-06
+CUST0211,Male,42,Coimbatore,Beauty,2025-08-10,3,399,1197,Cash on Delivery,Sanjay Nair,South,Moisturizer,Delivered,2025-08-08
+CUST0158,Male,59,Chennai,Home & Kitchen,2026-07-25,4,999,3996,Debit Card,Pooja Gupta,South,Bedsheet,Delivered,2026-07-18
+CUST0108,Male,58,Pune,Books,2026-01-10,4,450,1800,Cash on Delivery,Vikram Rao,West,Python Basics,Delivered,2026-01-03
+CUST0100,Male,38,Patna,Books,2025-10-15,1,550,550,Cash on Delivery,Karthik Patel,East,SQL Guide,Processing,2025-10-15
+CUST0250,Male,60,Bhubaneswar,Clothing,2025-03-02,5,899,4495,Cash on Delivery,Ananya Kumar,East,Kurti,Shipped,2025-02-27
+CUST0046,Female,65,Bhubaneswar,Home & Kitchen,2025-12-29,1,549,549,Credit Card,Meena Gupta,East,Storage Box,Shipped,2025-12-27
+CUST0045,Male,21,Ahmedabad,Clothing,2025-01-28,2,1799,3598,Net Banking,Isha Sharma,West,Sneakers,Delivered,2025-01-21
+CUST0088,Male,19,Bengaluru,Clothing,2025-04-29,2,1799,3598,Debit Card,Ananya Singh,South,Sneakers,Returned,2025-04-24
+CUST0087,Male,28,Mumbai,Beauty,2025-07-03,3,499,1497,Net Banking,Divya Singh,West,Sunscreen,Delivered,2025-06-28
+CUST0079,Male,64,Coimbatore,Electronics,2026-08-05,4,1299,5196,Debit Card,Divya Patel,South,Power Bank,Delivered,2026-08-05
+CUST0240,Female,65,Chennai,Electronics,2025-11-26,3,1499,4497,UPI,Isha Patel,South,Bluetooth Headphones,Shipped,2025-11-24
+CUST0003,Male,62,Guwahati,Electronics,2025-04-21,3,2499,7497,Cash on Delivery,Karthik Reddy,East,Smart Watch,Delivered,2025-04-21
+CUST0227,Female,40,Pune,Books,2026-05-09,1,399,399,UPI,Kavya Nair,West,Business Studies,Delivered,2026-05-06
+CUST0006,Male,22,Lucknow,Home & Kitchen,2025-06-15,4,399,1596,UPI,Rohan Iyer,North,Water Bottle,Delivered,2025-06-14
+CUST0181,Other,28,Guwahati,Books,2025-02-25,2,399,798,Credit Card,Aarav Das,East,Business Studies,Delivered,2025-02-24
+CUST0170,Male,24,Ahmedabad,Electronics,2026-07-24,5,899,4495,Debit Card,Divya Iyer,West,USB Keyboard,Delivered,2026-07-17
+CUST0023,Female,30,Chandigarh,Electronics,2025-06-28,2,599,1198,Cash on Delivery,Divya Gupta,North,Wireless Mouse,Returned,2025-06-24
+CUST0201,Female,60,Lucknow,Home & Kitchen,2026-02-03,5,2899,14495,Cash on Delivery,Sanjay Nair,North,Mixer Grinder,Delivered,2026-02-01
+CUST0115,Female,47,Bhubaneswar,Home & Kitchen,2026-08-01,3,399,1197,UPI,Priya Iyer,East,Water Bottle,Delivered,2026-08-01
+CUST0207,Other,32,Lucknow,Books,2026-06-26,4,450,1800,Cash on Delivery,Nithya Das,North,Python Basics,Returned,2026-06-20
+CUST0077,Other,20,Coimbatore,Books,2026-08-11,5,299,1495,Cash on Delivery,Rahul Das,South,Novel,Delivered,2026-08-09
+CUST0249,Male,20,Bengaluru,Beauty,2025-07-28,4,249,996,Debit Card,Vikram Reddy,South,Face Wash,Processing,2025-07-26
+CUST0023,Female,53,Kolkata,Home & Kitchen,2026-04-15,5,1599,7995,Net Banking,Sanjay Rao,East,Cookware Set,Processing,2026-04-15
+CUST0107,Other,55,Mumbai,Books,2026-08-01,1,450,450,Net Banking,Arjun Patel,West,Python Basics,Processing,2026-07-31
+CUST0068,Other,56,Guwahati,Beauty,2025-10-16,2,249,498,Net Banking,Sanjay Nair,East,Face Wash,Delivered,2025-10-10
+CUST0102,Male,65,Mumbai,Beauty,2025-01-26,3,299,897,Debit Card,Rohan Reddy,West,Shampoo,Processing,2025-01-21
+CUST0216,Male,26,Patna,Home & Kitchen,2025-10-09,3,999,2997,UPI,Isha Kumar,East,Bedsheet,Shipped,2025-10-03
+CUST0055,Other,41,Coimbatore,Electronics,2025-03-13,2,1299,2598,Cash on Delivery,Kavya Nair,South,Power Bank,Processing,2025-03-09
+CUST0045,Male,33,Chennai,Electronics,2026-01-08,1,899,899,Cash on Delivery,Vikram Reddy,South,USB Keyboard,Delivered,2026-01-05
+CUST0175,Female,49,Mumbai,Books,2026-05-06,2,399,798,Debit Card,Aarav Reddy,West,Business Studies,Delivered,2026-05-01
+CUST0008,Male,54,Lucknow,Clothing,2026-11-28,2,1299,2598,Cash on Delivery,Sanjay Sharma,North,Jeans,Delivered,2026-11-25
+CUST0122,Other,18,Delhi,Clothing,2025-11-13,5,899,4495,Cash on Delivery,Arjun Patel,North,Kurti,Delivered,2025-11-09
+CUST0065,Female,61,Guwahati,Books,2026-08-23,4,299,1196,Debit Card,Vikram Nair,East,Novel,Delivered,2026-08-22
+CUST0176,Male,39,Patna,Home & Kitchen,2025-09-29,3,1599,4797,Net Banking,Lakshmi Nair,East,Cookware Set,Delivered,2025-09-25
+CUST0207,Other,38,Chennai,Clothing,2025-11-03,4,499,1996,Cash on Delivery,Pooja Das,South,T-Shirt,Cancelled,2025-10-30
+CUST0150,Female,64,Mumbai,Clothing,2026-11-24,4,1799,7196,Credit Card,Varun Reddy,West,Sneakers,Delivered,2026-11-19
+CUST0025,Other,34,Hyderabad,Books,2026-11-03,3,550,1650,Credit Card,Isha Patel,South,SQL Guide,Delivered,2026-11-02
+CUST0202,Female,55,Guwahati,Home & Kitchen,2026-04-27,1,999,999,Net Banking,Rohan Singh,East,Bedsheet,Cancelled,2026-04-27
+CUST0228,Male,61,Chandigarh,Beauty,2026-02-28,3,1199,3597,Credit Card,Vikram Rao,North,Perfume,Cancelled,2026-02-28
+CUST0088,Female,27,Bengaluru,Home & Kitchen,2026-05-20,1,399,399,Credit Card,Kavya Gupta,South,Water Bottle,Shipped,2026-05-15
+CUST0002,Male,28,Kolkata,Books,2025-04-03,4,550,2200,Cash on Delivery,Manoj Iyer,East,SQL Guide,Shipped,2025-04-01
+CUST0248,Male,20,Surat,Books,2025-01-20,3,550,1650,Net Banking,Isha Das,West,SQL Guide,Processing,2025-01-15
+CUST0174,Male,62,Chennai,Home & Kitchen,2025-04-22,2,1599,3198,Debit Card,Aarav Reddy,South,Cookware Set,Delivered,2025-04-16
+CUST0211,Female,47,Chennai,Books,2025-12-18,5,299,1495,Credit Card,Priya Iyer,South,Novel,Cancelled,2025-12-12
+CUST0092,Female,19,Guwahati,Clothing,2025-08-05,2,1299,2598,Credit Card,Vikram Patel,East,Jeans,Shipped,2025-08-05
+CUST0183,Other,34,Lucknow,Books,2026-09-01,1,299,299,UPI,Priya Das,North,Novel,Shipped,2026-09-01
+CUST0107,Male,53,Delhi,Home & Kitchen,2025-07-30,2,999,1998,UPI,Manoj Das,North,Bedsheet,Delivered,2025-07-30
+CUST0108,Other,57,Bhubaneswar,Electronics,2025-04-26,1,2499,2499,Credit Card,Lakshmi Rao,East,Smart Watch,Delivered,2025-04-19
+CUST0092,Male,20,Bhubaneswar,Books,2026-05-13,2,399,798,UPI,Kavya Iyer,East,Business Studies,Delivered,2026-05-08
+CUST0214,Male,23,Delhi,Books,2025-09-23,1,450,450,Debit Card,Varun Nair,North,Python Basics,Delivered,2025-09-20
+CUST0013,Male,36,Guwahati,Home & Kitchen,2025-04-30,4,1599,6396,UPI,Lakshmi Patel,East,Cookware Set,Cancelled,2025-04-29
+CUST0170,Female,46,Jaipur,Books,2026-01-22,1,699,699,Cash on Delivery,Ananya Singh,North,Data Analytics,Delivered,2026-01-17
+CUST0070,Female,59,Surat,Clothing,2025-03-04,2,499,998,Net Banking,Sanjay Nair,West,T-Shirt,Delivered,2025-03-02
+CUST0047,Female,57,Surat,Electronics,2026-05-16,4,1499,5996,Cash on Delivery,Pooja Das,West,Bluetooth Headphones,Cancelled,2026-05-15
+CUST0067,Other,61,Delhi,Books,2025-08-23,5,299,1495,Net Banking,Rohan Sharma,North,Novel,Delivered,2025-08-18
+CUST0170,Female,60,Chandigarh,Beauty,2026-09-20,5,399,1995,Credit Card,Meena Nair,North,Moisturizer,Delivered,2026-09-20
+CUST0223,Female,38,Surat,Clothing,2025-02-24,3,899,2697,Cash on Delivery,Ananya Kumar,West,Kurti,Shipped,2025-02-21
+CUST0021,Other,46,Pune,Electronics,2025-11-21,4,899,3596,UPI,Manoj Nair,West,USB Keyboard,Returned,2025-11-20
+CUST0106,Other,18,Chandigarh,Electronics,2026-10-19,5,1299,6495,Net Banking,Priya Rao,North,Power Bank,Cancelled,2026-10-15
+CUST0244,Male,32,Coimbatore,Beauty,2026-10-04,5,299,1495,Debit Card,Rohan Singh,South,Shampoo,Processing,2026-09-27
+CUST0025,Female,40,Mumbai,Home & Kitchen,2026-01-19,5,549,2745,Credit Card,Meena Sharma,West,Storage Box,Delivered,2026-01-18
+CUST0211,Female,57,Pune,Clothing,2026-02-10,1,1299,1299,Credit Card,Kavya Kumar,West,Jeans,Delivered,2026-02-07
+CUST0194,Other,61,Kolkata,Books,2026-04-16,4,450,1800,UPI,Kavya Sharma,East,Python Basics,Returned,2026-04-14
+CUST0215,Other,29,Chandigarh,Books,2025-04-23,2,550,1100,Net Banking,Varun Nair,North,SQL Guide,Shipped,2025-04-17
+CUST0108,Female,43,Guwahati,Home & Kitchen,2025-05-19,4,1599,6396,Net Banking,Pooja Reddy,East,Cookware Set,Delivered,2025-05-17
+CUST0183,Male,31,Patna,Books,2026-11-22,3,699,2097,Credit Card,Nithya Reddy,East,Data Analytics,Returned,2026-11-20
+CUST0195,Female,55,Kolkata,Books,2025-10-26,5,399,1995,Net Banking,Sneha Rao,East,Business Studies,Processing,2025-10-20
+CUST0098,Other,21,Delhi,Clothing,2025-10-25,2,899,1798,UPI,Arjun Sharma,North,Kurti,Delivered,2025-10-21
+CUST0193,Female,46,Bhubaneswar,Electronics,2025-08-24,5,1299,6495,Debit Card,Nithya Sharma,East,Power Bank,Delivered,2025-08-18
+CUST0100,Other,21,Chandigarh,Electronics,2026-10-05,2,2499,4998,Debit Card,Kavya Singh,North,Smart Watch,Processing,2026-09-28
+CUST0076,Other,22,Bengaluru,Clothing,2025-05-09,5,1299,6495,Debit Card,Manoj Patel,South,Jeans,Delivered,2025-05-03
+CUST0042,Male,39,Bhubaneswar,Beauty,2025-06-12,1,399,399,Net Banking,Varun Iyer,East,Moisturizer,Shipped,2025-06-07
+CUST0203,Female,22,Guwahati,Home & Kitchen,2025-07-09,2,549,1098,Credit Card,Varun Rao,East,Storage Box,Processing,2025-07-08
+CUST0024,Male,60,Surat,Home & Kitchen,2025-10-31,3,1599,4797,Net Banking,Sneha Reddy,West,Cookware Set,Returned,2025-10-28
+CUST0030,Male,59,Mumbai,Books,2025-02-15,2,299,598,UPI,Sneha Nair,West,Novel,Delivered,2025-02-10
+CUST0139,Other,41,Ahmedabad,Books,2026-05-14,4,299,1196,Credit Card,Divya Sharma,West,Novel,Delivered,2026-05-14
+CUST0243,Other,52,Kolkata,Electronics,2026-11-21,2,599,1198,Cash on Delivery,Lakshmi Patel,East,Wireless Mouse,Cancelled,2026-11-18
+CUST0138,Other,61,Jaipur,Clothing,2025-12-06,4,499,1996,UPI,Kavya Kumar,North,T-Shirt,Delivered,2025-12-06
+CUST0143,Male,34,Hyderabad,Beauty,2026-10-14,4,499,1996,UPI,Rahul Gupta,South,Sunscreen,Delivered,2026-10-08
+CUST0137,Male,65,Mumbai,Books,2026-01-03,1,450,450,Debit Card,Aarav Gupta,West,Python Basics,Delivered,2026-01-02
+CUST0196,Female,60,Lucknow,Electronics,2026-07-04,2,899,1798,Cash on Delivery,Manoj Das,North,USB Keyboard,Delivered,2026-07-01
+CUST0077,Other,53,Bhubaneswar,Clothing,2025-01-12,1,499,499,UPI,Sneha Sharma,East,T-Shirt,Delivered,2025-01-06
+CUST0192,Female,59,Bhubaneswar,Books,2025-07-11,2,550,1100,Debit Card,Sneha Reddy,East,SQL Guide,Shipped,2025-07-08
+CUST0047,Other,47,Chennai,Books,2026-11-20,3,450,1350,Credit Card,Varun Sharma,South,Python Basics,Delivered,2026-11-19
+CUST0092,Male,36,Ahmedabad,Books,2025-11-29,2,450,900,Net Banking,Arjun Reddy,West,Python Basics,Delivered,2025-11-22
+CUST0145,Female,45,Bhubaneswar,Clothing,2025-09-13,3,499,1497,Cash on Delivery,Varun Singh,East,T-Shirt,Processing,2025-09-10
+CUST0035,Female,46,Patna,Home & Kitchen,2026-07-20,4,1599,6396,Net Banking,Rohan Nair,East,Cookware Set,Delivered,2026-07-19
+CUST0220,Male,34,Lucknow,Electronics,2026-06-04,1,599,599,Net Banking,Arjun Rao,North,Wireless Mouse,Processing,2026-06-04
+CUST0233,Female,52,Pune,Books,2026-01-16,2,399,798,Net Banking,Priya Rao,West,Business Studies,Delivered,2026-01-10
+CUST0119,Male,43,Bhubaneswar,Home & Kitchen,2026-11-13,1,549,549,Net Banking,Deepak Rao,East,Storage Box,Processing,2026-11-10
+CUST0115,Other,54,Bengaluru,Clothing,2025-02-14,3,1999,5997,Credit Card,Ananya Patel,South,Jacket,Processing,2025-02-11
+CUST0095,Other,31,Lucknow,Books,2026-05-03,4,699,2796,UPI,Meena Sharma,North,Data Analytics,Cancelled,2026-04-26
+CUST0181,Other,34,Kolkata,Books,2025-07-04,5,299,1495,Debit Card,Deepak Iyer,East,Novel,Shipped,2025-06-28
+CUST0097,Female,40,Lucknow,Home & Kitchen,2026-09-11,4,999,3996,Credit Card,Meena Rao,North,Bedsheet,Delivered,2026-09-11
+CUST0059,Other,35,Pune,Clothing,2025-06-16,2,1299,2598,UPI,Rahul Rao,West,Jeans,Shipped,2025-06-11
+CUST0208,Female,61,Coimbatore,Beauty,2026-08-30,2,499,998,Cash on Delivery,Rohan Kumar,South,Sunscreen,Shipped,2026-08-28
+CUST0012,Other,28,Jaipur,Clothing,2026-08-12,1,1799,1799,Debit Card,Arjun Gupta,North,Sneakers,Delivered,2026-08-10
+CUST0154,Other,64,Coimbatore,Home & Kitchen,2026-04-12,2,2899,5798,Credit Card,Varun Sharma,South,Mixer Grinder,Cancelled,2026-04-05
+CUST0154,Male,57,Coimbatore,Books,2025-12-24,2,699,1398,UPI,Arjun Gupta,South,Data Analytics,Shipped,2025-12-17
+CUST0099,Male,30,Coimbatore,Books,2025-06-04,4,299,1196,Net Banking,Arjun Kumar,South,Novel,Delivered,2025-06-03
+CUST0024,Other,52,Delhi,Electronics,2026-03-12,5,899,4495,Net Banking,Isha Patel,North,USB Keyboard,Cancelled,2026-03-07
+CUST0241,Female,55,Pune,Books,2025-05-22,4,450,1800,Credit Card,Isha Das,West,Python Basics,Delivered,2025-05-18
+CUST0154,Female,30,Lucknow,Electronics,2026-06-21,5,599,2995,Cash on Delivery,Nithya Das,North,Wireless Mouse,Delivered,2026-06-20
+CUST0105,Male,45,Hyderabad,Books,2026-07-09,3,699,2097,Net Banking,Sneha Kumar,South,Data Analytics,Shipped,2026-07-03
+CUST0194,Other,53,Guwahati,Beauty,2026-08-03,3,399,1197,Debit Card,Vikram Das,East,Moisturizer,Delivered,2026-07-27
+CUST0189,Other,32,Guwahati,Beauty,2025-08-14,1,399,399,Net Banking,Arjun Kumar,East,Moisturizer,Processing,2025-08-08
+CUST0100,Male,48,Jaipur,Books,2025-03-11,1,399,399,UPI,Aarav Kumar,North,Business Studies,Delivered,2025-03-07
+CUST0239,Other,51,Chandigarh,Home & Kitchen,2025-07-06,1,549,549,Credit Card,Sanjay Gupta,North,Storage Box,Delivered,2025-06-29
+CUST0009,Other,62,Bhubaneswar,Clothing,2026-11-22,2,1799,3598,UPI,Pooja Rao,East,Sneakers,Delivered,2026-11-22
+CUST0071,Other,43,Chennai,Beauty,2026-06-15,2,1199,2398,UPI,Sanjay Singh,South,Perfume,Processing,2026-06-15
+CUST0186,Female,40,Lucknow,Home & Kitchen,2025-07-26,5,399,1995,Net Banking,Nithya Gupta,North,Water Bottle,Cancelled,2025-07-19
+CUST0045,Male,53,Lucknow,Electronics,2025-12-16,3,1299,3897,Debit Card,Kavya Rao,North,Power Bank,Processing,2025-12-15
+CUST0248,Female,33,Guwahati,Home & Kitchen,2026-08-24,4,999,3996,Debit Card,Sanjay Gupta,East,Bedsheet,Delivered,2026-08-24
+CUST0163,Female,44,Chandigarh,Home & Kitchen,2025-01-14,5,549,2745,UPI,Meena Reddy,North,Storage Box,Delivered,2025-01-10
+CUST0020,Female,38,Ahmedabad,Home & Kitchen,2025-10-05,5,399,1995,Credit Card,Nithya Patel,West,Water Bottle,Cancelled,2025-10-03
+CUST0061,Male,32,Pune,Clothing,2026-01-02,5,1299,6495,UPI,Meena Iyer,West,Jeans,Processing,2025-12-31
+CUST0158,Male,48,Chandigarh,Home & Kitchen,2026-05-24,3,549,1647,Net Banking,Aarav Rao,North,Storage Box,Delivered,2026-05-20
+CUST0057,Male,51,Guwahati,Beauty,2025-02-08,5,499,2495,Credit Card,Varun Patel,East,Sunscreen,Delivered,2025-02-03
+CUST0179,Female,62,Mumbai,Electronics,2026-01-25,2,599,1198,Net Banking,Deepak Nair,West,Wireless Mouse,Delivered,2026-01-24
+CUST0141,Female,48,Bhubaneswar,Books,2025-07-15,3,699,2097,Cash on Delivery,Karthik Reddy,East,Data Analytics,Delivered,2025-07-08
+CUST0219,Female,29,Patna,Books,2025-08-24,5,550,2750,Credit Card,Sanjay Iyer,East,SQL Guide,Processing,2025-08-23
+CUST0051,Female,18,Surat,Clothing,2025-05-23,4,1999,7996,Debit Card,Arjun Patel,West,Jacket,Processing,2025-05-18
+CUST0102,Male,31,Kolkata,Home & Kitchen,2026-04-11,1,999,999,Debit Card,Lakshmi Patel,East,Bedsheet,Delivered,2026-04-06
+CUST0006,Female,61,Patna,Books,2026-08-15,5,550,2750,Debit Card,Kavya Kumar,East,SQL Guide,Returned,2026-08-13
+CUST0173,Other,46,Patna,Electronics,2025-10-28,5,899,4495,Credit Card,Deepak Nair,East,USB Keyboard,Shipped,2025-10-21
+CUST0108,Female,22,Hyderabad,Electronics,2025-08-27,3,1499,4497,Debit Card,Pooja Gupta,South,Bluetooth Headphones,Delivered,2025-08-22
+CUST0070,Other,55,Guwahati,Books,2025-06-23,4,399,1596,Credit Card,Manoj Singh,East,Business Studies,Cancelled,2025-06-21
+CUST0241,Male,43,Hyderabad,Electronics,2026-04-30,1,599,599,Cash on Delivery,Rahul Reddy,South,Wireless Mouse,Delivered,2026-04-30
+CUST0068,Male,59,Delhi,Beauty,2025-09-15,2,299,598,Credit Card,Pooja Patel,North,Shampoo,Delivered,2025-09-11
+CUST0008,Female,48,Bengaluru,Beauty,2026-07-23,3,1199,3597,Net Banking,Priya Singh,South,Perfume,Delivered,2026-07-16
+CUST0162,Other,58,Coimbatore,Books,2026-05-12,3,699,2097,Cash on Delivery,Varun Das,South,Data Analytics,Processing,2026-05-09
+CUST0106,Female,18,Patna,Electronics,2025-12-23,2,1299,2598,UPI,Karthik Patel,East,Power Bank,Delivered,2025-12-19
+CUST0077,Female,56,Surat,Clothing,2026-01-21,5,499,2495,Net Banking,Aarav Das,West,T-Shirt,Delivered,2026-01-18
+CUST0064,Female,32,Surat,Home & Kitchen,2026-10-06,4,2899,11596,Net Banking,Ananya Das,West,Mixer Grinder,Delivered,2026-10-03
+CUST0167,Female,30,Patna,Electronics,2025-10-25,2,1499,2998,Net Banking,Nithya Iyer,East,Bluetooth Headphones,Shipped,2025-10-24
+CUST0180,Male,38,Ahmedabad,Electronics,2026-07-02,1,1499,1499,UPI,Pooja Nair,West,Bluetooth Headphones,Delivered,2026-07-02
+CUST0033,Male,23,Patna,Clothing,2025-08-16,4,499,1996,Cash on Delivery,Manoj Sharma,East,T-Shirt,Delivered,2025-08-11
+CUST0179,Male,27,Guwahati,Electronics,2025-03-22,4,2499,9996,Debit Card,Priya Singh,East,Smart Watch,Delivered,2025-03-15
+CUST0032,Female,33,Mumbai,Electronics,2025-04-10,4,1499,5996,Debit Card,Meena Das,West,Bluetooth Headphones,Delivered,2025-04-07
+CUST0162,Other,25,Bhubaneswar,Home & Kitchen,2025-07-28,3,999,2997,Credit Card,Priya Rao,East,Bedsheet,Cancelled,2025-07-23
+CUST0163,Male,28,Jaipur,Home & Kitchen,2026-02-13,1,549,549,UPI,Kavya Singh,North,Storage Box,Delivered,2026-02-10
+CUST0096,Male,49,Pune,Electronics,2026-10-03,3,1299,3897,Credit Card,Rahul Reddy,West,Power Bank,Delivered,2026-10-03
+CUST0125,Other,59,Jaipur,Home & Kitchen,2025-01-28,2,999,1998,Credit Card,Meena Singh,North,Bedsheet,Delivered,2025-01-22
+CUST0125,Female,52,Kolkata,Beauty,2025-07-16,5,399,1995,Cash on Delivery,Manoj Rao,East,Moisturizer,Delivered,2025-07-11
+CUST0018,Female,36,Bhubaneswar,Home & Kitchen,2026-04-10,3,549,1647,Net Banking,Deepak Patel,East,Storage Box,Processing,2026-04-10
+CUST0227,Female,57,Pune,Clothing,2026-11-12,1,899,899,Cash on Delivery,Aarav Gupta,West,Kurti,Delivered,2026-11-06
+CUST0083,Male,24,Hyderabad,Books,2025-05-15,1,450,450,Credit Card,Kavya Singh,South,Python Basics,Cancelled,2025-05-13
+CUST0050,Other,59,Chandigarh,Beauty,2026-10-05,5,499,2495,Credit Card,Lakshmi Sharma,North,Sunscreen,Delivered,2026-10-01
+CUST0239,Male,47,Delhi,Electronics,2026-03-07,5,2499,12495,UPI,Vikram Nair,North,Smart Watch,Processing,2026-03-02
+CUST0188,Male,31,Kolkata,Books,2025-08-31,1,450,450,Net Banking,Rahul Iyer,East,Python Basics,Delivered,2025-08-25
+CUST0143,Other,24,Bengaluru,Books,2026-11-19,4,699,2796,Credit Card,Nithya Das,South,Data Analytics,Cancelled,2026-11-13
+CUST0130,Other,56,Coimbatore,Beauty,2026-07-23,3,299,897,Cash on Delivery,Rohan Patel,South,Shampoo,Processing,2026-07-18
+CUST0156,Other,31,Ahmedabad,Beauty,2026-01-11,3,1199,3597,Cash on Delivery,Meena Gupta,West,Perfume,Delivered,2026-01-04
+CUST0073,Other,26,Delhi,Home & Kitchen,2025-08-19,3,2899,8697,UPI,Pooja Sharma,North,Mixer Grinder,Cancelled,2025-08-16
+CUST0025,Female,27,Bhubaneswar,Clothing,2026-08-23,3,899,2697,Debit Card,Priya Nair,East,Kurti,Delivered,2026-08-20
+CUST0146,Other,38,Chandigarh,Beauty,2026-08-15,4,399,1596,Debit Card,Vikram Kumar,North,Moisturizer,Shipped,2026-08-14
+CUST0021,Female,45,Chandigarh,Beauty,2026-10-31,2,249,498,Cash on Delivery,Priya Singh,North,Face Wash,Shipped,2026-10-31
+CUST0135,Other,54,Lucknow,Clothing,2025-08-17,5,899,4495,Cash on Delivery,Priya Singh,North,Kurti,Delivered,2025-08-15
+CUST0057,Female,27,Mumbai,Clothing,2026-05-03,1,899,899,Debit Card,Kavya Iyer,West,Kurti,Delivered,2026-05-03
+CUST0129,Male,48,Chandigarh,Books,2026-02-12,4,550,2200,Net Banking,Kavya Patel,North,SQL Guide,Shipped,2026-02-09
+CUST0019,Female,61,Bengaluru,Books,2026-11-25,1,450,450,Debit Card,Karthik Das,South,Python Basics,Delivered,2026-11-19
+CUST0089,Female,28,Hyderabad,Home & Kitchen,2026-10-03,4,549,2196,Credit Card,Pooja Sharma,South,Storage Box,Delivered,2026-10-01
+CUST0040,Other,21,Hyderabad,Clothing,2025-10-22,2,1799,3598,UPI,Rahul Kumar,South,Sneakers,Delivered,2025-10-22
+CUST0121,Male,65,Guwahati,Books,2026-07-18,2,550,1100,Net Banking,Aarav Singh,East,SQL Guide,Delivered,2026-07-14
+CUST0097,Male,34,Chennai,Clothing,2025-07-29,3,499,1497,UPI,Varun Rao,South,T-Shirt,Delivered,2025-07-25
+CUST0170,Male,19,Chandigarh,Home & Kitchen,2026-01-26,2,999,1998,Cash on Delivery,Karthik Singh,North,Bedsheet,Cancelled,2026-01-25
+CUST0051,Other,63,Jaipur,Electronics,2026-07-01,2,599,1198,Cash on Delivery,Deepak Nair,North,Wireless Mouse,Delivered,2026-06-27
+CUST0089,Other,37,Chennai,Clothing,2025-03-09,3,1799,5397,UPI,Sneha Singh,South,Sneakers,Cancelled,2025-03-05
+CUST0039,Other,26,Bhubaneswar,Electronics,2026-11-29,5,899,4495,Net Banking,Rohan Das,East,USB Keyboard,Delivered,2026-11-26
+CUST0249,Female,46,Coimbatore,Books,2026-11-02,2,550,1100,Credit Card,Divya Gupta,South,SQL Guide,Shipped,2026-10-31
+CUST0177,Female,27,Hyderabad,Books,2025-03-12,3,550,1650,Credit Card,Deepak Patel,South,SQL Guide,Delivered,2025-03-11
+CUST0226,Female,46,Lucknow,Home & Kitchen,2025-04-22,2,399,798,Net Banking,Kavya Das,North,Water Bottle,Delivered,2025-04-20
+CUST0153,Other,19,Bhubaneswar,Home & Kitchen,2025-05-25,4,2899,11596,Debit Card,Meena Reddy,East,Mixer Grinder,Processing,2025-05-18
+CUST0126,Male,30,Coimbatore,Clothing,2025-01-20,4,499,1996,Credit Card,Isha Patel,South,T-Shirt,Returned,2025-01-16
+CUST0017,Other,49,Bengaluru,Home & Kitchen,2026-03-20,2,999,1998,Net Banking,Ananya Nair,South,Bedsheet,Processing,2026-03-14
+CUST0101,Other,52,Ahmedabad,Books,2025-04-29,5,450,2250,UPI,Pooja Gupta,West,Python Basics,Delivered,2025-04-22
+CUST0189,Female,51,Coimbatore,Electronics,2026-04-02,3,1499,4497,Debit Card,Priya Rao,South,Bluetooth Headphones,Cancelled,2026-03-27
+CUST0109,Male,62,Pune,Books,2026-10-31,4,550,2200,Net Banking,Divya Gupta,West,SQL Guide,Delivered,2026-10-24
+CUST0200,Male,43,Jaipur,Beauty,2025-01-28,4,299,1196,Credit Card,Varun Rao,North,Shampoo,Delivered,2025-01-26
+CUST0065,Other,64,Mumbai,Electronics,2026-04-11,1,599,599,Cash on Delivery,Rohan Patel,West,Wireless Mouse,Delivered,2026-04-06
+CUST0141,Male,39,Coimbatore,Books,2025-05-31,2,550,1100,UPI,Sanjay Sharma,South,SQL Guide,Processing,2025-05-29
+CUST0080,Other,29,Ahmedabad,Electronics,2025-01-08,2,1499,2998,Cash on Delivery,Manoj Iyer,West,Bluetooth Headphones,Delivered,2025-01-04
+CUST0156,Male,55,Mumbai,Beauty,2026-03-30,4,499,1996,UPI,Isha Reddy,West,Sunscreen,Shipped,2026-03-29
+CUST0159,Male,29,Hyderabad,Clothing,2025-02-09,3,499,1497,Net Banking,Nithya Reddy,South,T-Shirt,Cancelled,2025-02-07
+CUST0236,Male,44,Patna,Clothing,2026-09-20,3,1299,3897,Net Banking,Rahul Sharma,East,Jeans,Returned,2026-09-18
+CUST0024,Female,42,Kolkata,Electronics,2025-03-12,5,899,4495,UPI,Divya Singh,East,USB Keyboard,Delivered,2025-03-08
+CUST0135,Male,62,Patna,Clothing,2025-04-23,1,1799,1799,Net Banking,Kavya Rao,East,Sneakers,Delivered,2025-04-22
+CUST0156,Other,54,Guwahati,Books,2026-09-29,2,699,1398,Cash on Delivery,Rohan Iyer,East,Data Analytics,Delivered,2026-09-22
+CUST0227,Other,36,Pune,Clothing,2025-02-01,1,499,499,UPI,Pooja Reddy,West,T-Shirt,Shipped,2025-01-25
+CUST0106,Female,53,Coimbatore,Clothing,2025-10-20,2,499,998,Debit Card,Priya Singh,South,T-Shirt,Processing,2025-10-16
+CUST0197,Other,39,Patna,Home & Kitchen,2026-09-23,5,999,4995,Credit Card,Aarav Kumar,East,Bedsheet,Processing,2026-09-23
+CUST0237,Male,59,Patna,Clothing,2026-10-12,2,1999,3998,Net Banking,Isha Nair,East,Jacket,Cancelled,2026-10-05
+CUST0201,Other,37,Guwahati,Books,2026-07-03,5,699,3495,Debit Card,Kavya Sharma,East,Data Analytics,Delivered,2026-07-03
+CUST0249,Male,39,Kolkata,Beauty,2026-08-14,2,1199,2398,UPI,Arjun Iyer,East,Perfume,Delivered,2026-08-08
+CUST0182,Female,23,Patna,Beauty,2026-04-12,3,399,1197,Debit Card,Priya Iyer,East,Moisturizer,Delivered,2026-04-08
+CUST0096,Male,46,Chennai,Books,2026-05-30,4,450,1800,Cash on Delivery,Priya Reddy,South,Python Basics,Delivered,2026-05-28
+CUST0037,Other,26,Patna,Clothing,2026-02-02,4,499,1996,UPI,Lakshmi Rao,East,T-Shirt,Delivered,2026-02-01
+CUST0120,Other,60,Lucknow,Home & Kitchen,2025-11-19,5,2899,14495,Credit Card,Priya Kumar,North,Mixer Grinder,Delivered,2025-11-16
+CUST0137,Other,25,Patna,Home & Kitchen,2025-10-09,2,399,798,Net Banking,Rohan Nair,East,Water Bottle,Delivered,2025-10-08
+CUST0139,Female,35,Jaipur,Clothing,2025-09-10,5,899,4495,Net Banking,Sneha Rao,North,Kurti,Delivered,2025-09-08
+CUST0013,Female,61,Guwahati,Electronics,2025-02-26,4,599,2396,Credit Card,Arjun Sharma,East,Wireless Mouse,Delivered,2025-02-25
+CUST0080,Other,60,Ahmedabad,Books,2026-08-07,4,450,1800,Cash on Delivery,Rohan Reddy,West,Python Basics,Delivered,2026-08-05
+CUST0080,Male,32,Chandigarh,Clothing,2026-01-14,3,1799,5397,Debit Card,Manoj Nair,North,Sneakers,Delivered,2026-01-08
+CUST0125,Female,25,Guwahati,Home & Kitchen,2025-06-28,4,999,3996,Net Banking,Aarav Kumar,East,Bedsheet,Processing,2025-06-24
+CUST0104,Other,59,Chennai,Electronics,2026-04-24,5,2499,12495,Credit Card,Lakshmi Singh,South,Smart Watch,Shipped,2026-04-18
+CUST0250,Male,39,Bengaluru,Clothing,2026-03-27,4,1799,7196,Credit Card,Isha Das,South,Sneakers,Delivered,2026-03-22
+CUST0190,Male,55,Chennai,Books,2026-07-24,3,399,1197,Credit Card,Varun Nair,South,Business Studies,Processing,2026-07-23
+CUST0018,Other,56,Guwahati,Beauty,2026-10-23,4,299,1196,Credit Card,Pooja Kumar,East,Shampoo,Delivered,2026-10-23
+CUST0170,Other,36,Jaipur,Beauty,2026-04-06,5,1199,5995,Debit Card,Arjun Nair,North,Perfume,Delivered,2026-04-03
+CUST0236,Male,55,Patna,Electronics,2026-02-20,5,1299,6495,UPI,Kavya Singh,East,Power Bank,Cancelled,2026-02-18
+CUST0001,Male,36,Kolkata,Electronics,2026-09-03,4,1499,5996,Cash on Delivery,Nithya Singh,East,Bluetooth Headphones,Shipped,2026-08-28
+CUST0112,Other,29,Surat,Beauty,2026-07-29,2,399,798,Debit Card,Nithya Reddy,West,Moisturizer,Processing,2026-07-23
+CUST0074,Male,22,Pune,Electronics,2026-11-11,4,1499,5996,Credit Card,Arjun Patel,West,Bluetooth Headphones,Returned,2026-11-05
+CUST0165,Other,56,Jaipur,Beauty,2026-04-17,2,1199,2398,Cash on Delivery,Kavya Nair,North,Perfume,Shipped,2026-04-11
+CUST0058,Other,18,Ahmedabad,Books,2026-06-02,2,399,798,Net Banking,Ananya Das,West,Business Studies,Delivered,2026-05-29
+CUST0010,Other,41,Kolkata,Electronics,2025-03-25,4,1299,5196,Net Banking,Varun Nair,East,Power Bank,Processing,2025-03-23
+CUST0133,Other,23,Guwahati,Clothing,2026-10-15,1,1999,1999,Debit Card,Rahul Rao,East,Jacket,Shipped,2026-10-11
+CUST0117,Other,64,Chandigarh,Home & Kitchen,2025-11-02,3,999,2997,Net Banking,Deepak Nair,North,Bedsheet,Delivered,2025-10-29
+CUST0016,Male,54,Patna,Electronics,2025-02-01,5,2499,12495,Credit Card,Isha Gupta,East,Smart Watch,Delivered,2025-01-28
+CUST0065,Female,35,Lucknow,Home & Kitchen,2026-09-13,1,2899,2899,Credit Card,Arjun Gupta,North,Mixer Grinder,Cancelled,2026-09-11
+CUST0207,Other,33,Ahmedabad,Beauty,2025-02-08,5,399,1995,Credit Card,Ananya Iyer,West,Moisturizer,Returned,2025-02-03
+CUST0193,Male,60,Coimbatore,Beauty,2026-08-20,2,399,798,Debit Card,Kavya Das,South,Moisturizer,Delivered,2026-08-15
+CUST0043,Female,37,Delhi,Beauty,2026-01-30,2,1199,2398,Credit Card,Manoj Das,North,Perfume,Delivered,2026-01-24
+CUST0074,Other,38,Mumbai,Books,2026-07-04,1,450,450,Cash on Delivery,Manoj Das,West,Python Basics,Returned,2026-06-29
+CUST0070,Female,59,Patna,Books,2026-11-26,4,399,1596,Net Banking,Karthik Kumar,East,Business Studies,Processing,2026-11-23
+CUST0174,Other,18,Hyderabad,Electronics,2026-02-27,1,599,599,Cash on Delivery,Ananya Singh,South,Wireless Mouse,Delivered,2026-02-26
+CUST0186,Male,20,Bhubaneswar,Electronics,2025-03-03,1,1299,1299,UPI,Divya Iyer,East,Power Bank,Returned,2025-02-28
+CUST0220,Female,60,Delhi,Books,2025-07-12,1,550,550,UPI,Pooja Patel,North,SQL Guide,Delivered,2025-07-08
+CUST0197,Female,28,Ahmedabad,Electronics,2026-02-02,1,2499,2499,UPI,Kavya Singh,West,Smart Watch,Delivered,2026-01-27
+CUST0046,Female,30,Patna,Books,2026-10-30,2,399,798,Net Banking,Manoj Kumar,East,Business Studies,Delivered,2026-10-23
+CUST0158,Other,34,Pune,Electronics,2025-03-18,1,599,599,UPI,Lakshmi Nair,West,Wireless Mouse,Processing,2025-03-14
+CUST0168,Other,42,Pune,Home & Kitchen,2026-02-05,3,399,1197,Cash on Delivery,Aarav Sharma,West,Water Bottle,Delivered,2026-02-05
+CUST0104,Male,18,Surat,Beauty,2026-08-09,1,499,499,Debit Card,Rahul Rao,West,Sunscreen,Delivered,2026-08-04
+CUST0162,Other,39,Mumbai,Electronics,2026-10-29,3,899,2697,UPI,Rahul Singh,West,USB Keyboard,Delivered,2026-10-26
+CUST0077,Other,62,Pune,Home & Kitchen,2026-10-17,1,999,999,Credit Card,Sanjay Kumar,West,Bedsheet,Processing,2026-10-10
+CUST0007,Female,42,Jaipur,Electronics,2026-06-03,3,1299,3897,UPI,Varun Reddy,North,Power Bank,Returned,2026-05-27
+CUST0015,Female,25,Lucknow,Clothing,2026-11-28,4,1799,7196,Credit Card,Rohan Sharma,North,Sneakers,Processing,2026-11-26
+CUST0189,Other,19,Delhi,Beauty,2025-09-08,1,1199,1199,UPI,Arjun Nair,North,Perfume,Delivered,2025-09-06
+CUST0117,Other,22,Kolkata,Electronics,2026-09-05,4,599,2396,Credit Card,Pooja Patel,East,Wireless Mouse,Delivered,2026-09-02
+CUST0208,Male,61,Ahmedabad,Books,2025-11-29,2,299,598,Net Banking,Sanjay Singh,West,Novel,Processing,2025-11-26
+CUST0017,Male,44,Hyderabad,Clothing,2025-06-25,5,899,4495,Net Banking,Lakshmi Iyer,South,Kurti,Delivered,2025-06-18
+CUST0026,Male,19,Jaipur,Beauty,2025-01-10,1,249,249,Net Banking,Pooja Das,North,Face Wash,Cancelled,2025-01-08
+CUST0178,Male,27,Guwahati,Home & Kitchen,2026-03-01,4,549,2196,Net Banking,Isha Patel,East,Storage Box,Cancelled,2026-02-26
+CUST0184,Male,58,Jaipur,Home & Kitchen,2025-01-08,4,1599,6396,Net Banking,Isha Gupta,North,Cookware Set,Delivered,2025-01-05
+CUST0221,Male,47,Lucknow,Clothing,2025-07-19,1,899,899,Cash on Delivery,Nithya Rao,North,Kurti,Processing,2025-07-18
+CUST0041,Other,41,Pune,Home & Kitchen,2025-09-20,4,399,1596,Cash on Delivery,Priya Sharma,West,Water Bottle,Shipped,2025-09-15
+CUST0190,Male,28,Delhi,Electronics,2025-04-30,5,899,4495,Cash on Delivery,Priya Rao,North,USB Keyboard,Cancelled,2025-04-29
+CUST0051,Male,38,Guwahati,Clothing,2026-03-02,2,499,998,Credit Card,Rohan Reddy,East,T-Shirt,Delivered,2026-02-27
+CUST0150,Female,27,Chandigarh,Clothing,2025-07-08,4,1799,7196,Cash on Delivery,Isha Sharma,North,Sneakers,Delivered,2025-07-02
+CUST0250,Female,26,Hyderabad,Electronics,2025-10-17,1,1299,1299,Cash on Delivery,Karthik Reddy,South,Power Bank,Delivered,2025-10-15
+CUST0044,Female,56,Surat,Clothing,2026-08-18,2,1799,3598,Net Banking,Rohan Reddy,West,Sneakers,Delivered,2026-08-15
+CUST0152,Female,18,Pune,Beauty,2025-12-08,2,399,798,Net Banking,Isha Nair,West,Moisturizer,Shipped,2025-12-02
+CUST0107,Female,64,Chennai,Books,2026-07-04,4,450,1800,UPI,Priya Sharma,South,Python Basics,Delivered,2026-06-28
+CUST0062,Male,62,Surat,Beauty,2026-01-07,2,399,798,UPI,Rahul Rao,West,Moisturizer,Delivered,2026-01-03
+CUST0172,Other,47,Chandigarh,Books,2026-04-18,1,299,299,Cash on Delivery,Divya Patel,North,Novel,Processing,2026-04-11
+CUST0161,Other,22,Hyderabad,Beauty,2025-02-07,5,299,1495,Debit Card,Manoj Sharma,South,Shampoo,Delivered,2025-02-03
+CUST0159,Other,61,Chennai,Home & Kitchen,2026-02-02,1,2899,2899,UPI,Rohan Sharma,South,Mixer Grinder,Delivered,2026-01-28
+CUST0045,Other,63,Patna,Clothing,2025-09-03,3,1299,3897,Net Banking,Nithya Kumar,East,Jeans,Shipped,2025-09-02
+CUST0083,Other,61,Bengaluru,Beauty,2025-03-11,1,299,299,Cash on Delivery,Sneha Iyer,South,Shampoo,Delivered,2025-03-06
+CUST0182,Female,46,Chandigarh,Books,2025-07-19,1,699,699,Cash on Delivery,Nithya Rao,North,Data Analytics,Delivered,2025-07-12
+CUST0246,Male,35,Hyderabad,Electronics,2025-06-07,4,1499,5996,UPI,Rahul Kumar,South,Bluetooth Headphones,Delivered,2025-06-04
+CUST0249,Female,40,Guwahati,Beauty,2025-10-29,1,499,499,Credit Card,Nithya Patel,East,Sunscreen,Delivered,2025-10-26
+CUST0149,Female,55,Guwahati,Books,2026-04-18,4,299,1196,Debit Card,Rohan Singh,East,Novel,Shipped,2026-04-14
+CUST0059,Female,21,Hyderabad,Clothing,2026-04-14,3,899,2697,Credit Card,Isha Singh,South,Kurti,Shipped,2026-04-12
+CUST0250,Male,33,Bhubaneswar,Electronics,2026-08-14,3,599,1797,Debit Card,Ananya Patel,East,Wireless Mouse,Delivered,2026-08-12
+CUST0144,Female,27,Bengaluru,Home & Kitchen,2025-06-20,5,999,4995,UPI,Priya Singh,South,Bedsheet,Delivered,2025-06-16
+CUST0197,Female,27,Surat,Electronics,2025-12-10,5,1299,6495,Debit Card,Arjun Nair,West,Power Bank,Delivered,2025-12-06
+CUST0087,Male,26,Coimbatore,Books,2025-02-01,3,450,1350,Credit Card,Lakshmi Nair,South,Python Basics,Shipped,2025-01-26
+CUST0024,Other,59,Ahmedabad,Clothing,2025-08-20,5,1799,8995,UPI,Rohan Sharma,West,Sneakers,Delivered,2025-08-16
+CUST0250,Male,49,Mumbai,Home & Kitchen,2026-06-08,5,549,2745,Debit Card,Deepak Das,West,Storage Box,Cancelled,2026-06-08
+CUST0184,Female,41,Pune,Electronics,2025-12-30,3,2499,7497,Net Banking,Kavya Singh,West,Smart Watch,Returned,2025-12-26
+CUST0187,Female,36,Jaipur,Clothing,2025-05-24,4,1999,7996,Debit Card,Manoj Das,North,Jacket,Delivered,2025-05-23
+CUST0017,Male,18,Ahmedabad,Beauty,2025-07-06,4,299,1196,Credit Card,Varun Das,West,Shampoo,Processing,2025-06-29
+CUST0214,Other,49,Bengaluru,Electronics,2025-11-15,5,2499,12495,Cash on Delivery,Sanjay Iyer,South,Smart Watch,Shipped,2025-11-08
+CUST0203,Female,37,Chennai,Beauty,2026-03-06,3,249,747,Credit Card,Aarav Patel,South,Face Wash,Delivered,2026-03-04
+CUST0196,Male,56,Delhi,Home & Kitchen,2026-08-09,4,549,2196,Cash on Delivery,Karthik Nair,North,Storage Box,Cancelled,2026-08-03
+CUST0132,Female,28,Lucknow,Books,2025-12-01,2,450,900,Credit Card,Varun Sharma,North,Python Basics,Cancelled,2025-11-24
+CUST0014,Female,58,Bhubaneswar,Home & Kitchen,2025-10-27,3,2899,8697,Credit Card,Karthik Singh,East,Mixer Grinder,Delivered,2025-10-26
+CUST0140,Other,37,Jaipur,Home & Kitchen,2026-07-07,1,1599,1599,UPI,Rohan Singh,North,Cookware Set,Processing,2026-07-02
+CUST0096,Female,28,Hyderabad,Electronics,2026-06-03,2,1499,2998,Net Banking,Isha Das,South,Bluetooth Headphones,Processing,2026-05-31
+CUST0118,Male,19,Chandigarh,Beauty,2026-01-09,3,299,897,Net Banking,Rahul Kumar,North,Shampoo,Processing,2026-01-07
+CUST0182,Other,25,Bhubaneswar,Clothing,2025-08-25,2,1299,2598,Credit Card,Divya Sharma,East,Jeans,Delivered,2025-08-21
+CUST0177,Male,48,Chandigarh,Beauty,2025-04-21,2,249,498,Net Banking,Lakshmi Kumar,North,Face Wash,Processing,2025-04-21
+CUST0031,Male,37,Chandigarh,Electronics,2026-09-12,1,599,599,Credit Card,Karthik Sharma,North,Wireless Mouse,Shipped,2026-09-09
+CUST0008,Other,35,Hyderabad,Books,2025-06-17,3,699,2097,UPI,Rahul Patel,South,Data Analytics,Delivered,2025-06-14
+CUST0136,Female,28,Delhi,Books,2025-08-15,1,450,450,Net Banking,Vikram Reddy,North,Python Basics,Delivered,2025-08-08
+CUST0173,Female,42,Coimbatore,Beauty,2025-08-28,5,399,1995,Debit Card,Lakshmi Patel,South,Moisturizer,Delivered,2025-08-22
+CUST0029,Female,41,Chandigarh,Home & Kitchen,2025-03-31,1,549,549,Cash on Delivery,Deepak Patel,North,Storage Box,Delivered,2025-03-26
+CUST0154,Male,53,Guwahati,Beauty,2025-07-14,4,299,1196,Cash on Delivery,Divya Nair,East,Shampoo,Cancelled,2025-07-13
+CUST0004,Female,46,Bhubaneswar,Books,2025-06-02,1,450,450,Net Banking,Isha Kumar,East,Python Basics,Delivered,2025-05-27
+CUST0017,Female,30,Jaipur,Books,2025-09-02,1,399,399,Debit Card,Sneha Reddy,North,Business Studies,Processing,2025-08-27
+CUST0092,Female,49,Guwahati,Books,2026-04-12,2,699,1398,Cash on Delivery,Isha Gupta,East,Data Analytics,Delivered,2026-04-11
+CUST0161,Male,65,Pune,Electronics,2026-11-26,4,599,2396,Cash on Delivery,Arjun Sharma,West,Wireless Mouse,Returned,2026-11-26
+CUST0078,Male,22,Bhubaneswar,Books,2025-07-30,4,399,1596,Cash on Delivery,Pooja Gupta,East,Business Studies,Shipped,2025-07-26
+CUST0208,Male,20,Patna,Beauty,2026-04-11,4,249,996,Cash on Delivery,Nithya Rao,East,Face Wash,Cancelled,2026-04-06
+CUST0009,Other,37,Mumbai,Clothing,2025-05-22,4,1999,7996,Cash on Delivery,Ananya Rao,West,Jacket,Processing,2025-05-18
+CUST0169,Other,48,Chandigarh,Beauty,2026-06-03,2,1199,2398,Cash on Delivery,Nithya Rao,North,Perfume,Delivered,2026-06-03
+CUST0197,Male,19,Ahmedabad,Books,2026-01-16,2,450,900,Net Banking,Divya Singh,West,Python Basics,Processing,2026-01-11
+CUST0098,Female,40,Lucknow,Beauty,2026-11-12,1,299,299,Debit Card,Lakshmi Das,North,Shampoo,Delivered,2026-11-09
+CUST0223,Female,28,Delhi,Electronics,2025-02-15,3,1299,3897,Cash on Delivery,Divya Kumar,North,Power Bank,Shipped,2025-02-08
+CUST0006,Male,38,Ahmedabad,Beauty,2025-11-28,4,1199,4796,UPI,Isha Gupta,West,Perfume,Processing,2025-11-27
+CUST0128,Male,57,Hyderabad,Home & Kitchen,2025-08-02,4,1599,6396,UPI,Deepak Singh,South,Cookware Set,Shipped,2025-07-26
+CUST0068,Other,43,Hyderabad,Clothing,2026-08-17,1,1799,1799,Debit Card,Priya Iyer,South,Sneakers,Shipped,2026-08-16
+CUST0110,Male,59,Chandigarh,Home & Kitchen,2026-03-25,3,549,1647,Cash on Delivery,Vikram Singh,North,Storage Box,Delivered,2026-03-20
+CUST0172,Male,58,Guwahati,Books,2026-05-30,5,550,2750,Cash on Delivery,Nithya Patel,East,SQL Guide,Shipped,2026-05-27
+CUST0240,Other,30,Guwahati,Home & Kitchen,2025-09-06,2,999,1998,Debit Card,Varun Sharma,East,Bedsheet,Processing,2025-09-04
+CUST0082,Female,35,Surat,Home & Kitchen,2026-09-11,3,399,1197,UPI,Rahul Reddy,West,Water Bottle,Delivered,2026-09-08
+CUST0008,Female,49,Bengaluru,Books,2026-10-25,4,399,1596,Debit Card,Meena Iyer,South,Business Studies,Delivered,2026-10-25
+CUST0067,Male,59,Chennai,Electronics,2025-02-27,1,899,899,Debit Card,Karthik Rao,South,USB Keyboard,Delivered,2025-02-26
+CUST0230,Female,64,Chandigarh,Clothing,2026-08-09,1,1299,1299,Net Banking,Sneha Kumar,North,Jeans,Delivered,2026-08-08
+CUST0227,Other,25,Guwahati,Home & Kitchen,2026-02-07,5,1599,7995,Credit Card,Rahul Reddy,East,Cookware Set,Cancelled,2026-02-04
+CUST0045,Female,44,Chennai,Home & Kitchen,2026-05-23,1,549,549,UPI,Vikram Iyer,South,Storage Box,Shipped,2026-05-18
+CUST0122,Male,41,Guwahati,Beauty,2025-01-22,3,299,897,UPI,Meena Iyer,East,Shampoo,Processing,2025-01-22
+CUST0142,Other,62,Hyderabad,Home & Kitchen,2025-09-07,5,2899,14495,Cash on Delivery,Sanjay Iyer,South,Mixer Grinder,Delivered,2025-08-31
+CUST0024,Male,28,Patna,Beauty,2025-02-08,4,299,1196,Cash on Delivery,Meena Iyer,East,Shampoo,Cancelled,2025-02-04
+CUST0238,Male,28,Surat,Home & Kitchen,2026-01-02,1,549,549,Net Banking,Rohan Das,West,Storage Box,Shipped,2025-12-27
+CUST0178,Other,59,Guwahati,Clothing,2025-01-10,2,1999,3998,Debit Card,Aarav Sharma,East,Jacket,Delivered,2025-01-04
+CUST0029,Other,63,Kolkata,Clothing,2025-12-01,4,1799,7196,Credit Card,Ananya Reddy,East,Sneakers,Delivered,2025-11-24
+CUST0176,Female,30,Bhubaneswar,Electronics,2025-07-12,3,899,2697,Net Banking,Varun Singh,East,USB Keyboard,Cancelled,2025-07-06
+CUST0243,Other,57,Chennai,Clothing,2025-07-27,4,499,1996,Credit Card,Aarav Rao,South,T-Shirt,Processing,2025-07-23
+CUST0159,Female,27,Chandigarh,Electronics,2026-08-05,2,2499,4998,Net Banking,Kavya Gupta,North,Smart Watch,Delivered,2026-08-04
+CUST0212,Male,63,Surat,Clothing,2025-10-29,3,1299,3897,Cash on Delivery,Isha Kumar,West,Jeans,Delivered,2025-10-22
+CUST0211,Female,29,Bengaluru,Beauty,2025-10-29,1,399,399,Cash on Delivery,Divya Reddy,South,Moisturizer,Delivered,2025-10-25
+CUST0150,Male,48,Hyderabad,Clothing,2025-08-12,4,899,3596,Net Banking,Manoj Kumar,South,Kurti,Processing,2025-08-06
+CUST0025,Male,39,Kolkata,Clothing,2026-09-13,3,1999,5997,Net Banking,Nithya Sharma,East,Jacket,Delivered,2026-09-13
+CUST0102,Other,20,Ahmedabad,Books,2025-06-30,3,550,1650,Cash on Delivery,Sneha Patel,West,SQL Guide,Cancelled,2025-06-23
+CUST0082,Male,34,Chennai,Electronics,2025-05-18,1,2499,2499,Debit Card,Deepak Das,South,Smart Watch,Cancelled,2025-05-11
+CUST0073,Female,51,Guwahati,Home & Kitchen,2025-11-27,2,999,1998,Credit Card,Karthik Gupta,East,Bedsheet,Processing,2025-11-20
+CUST0049,Male,29,Mumbai,Electronics,2025-06-24,3,899,2697,Cash on Delivery,Arjun Sharma,West,USB Keyboard,Delivered,2025-06-17
+CUST0092,Female,49,Chandigarh,Electronics,2025-12-25,1,1499,1499,Debit Card,Nithya Nair,North,Bluetooth Headphones,Delivered,2025-12-24
+CUST0192,Other,60,Bengaluru,Books,2025-01-07,5,550,2750,UPI,Deepak Iyer,South,SQL Guide,Delivered,2025-01-05
+CUST0174,Male,36,Coimbatore,Electronics,2026-08-29,3,899,2697,Credit Card,Lakshmi Singh,South,USB Keyboard,Processing,2026-08-28
+CUST0118,Other,35,Delhi,Books,2025-02-21,3,450,1350,Net Banking,Isha Nair,North,Python Basics,Delivered,2025-02-14
+CUST0221,Female,21,Bengaluru,Electronics,2026-01-27,5,1299,6495,Credit Card,Priya Iyer,South,Power Bank,Delivered,2026-01-26
+CUST0023,Male,42,Coimbatore,Beauty,2025-05-08,2,299,598,Cash on Delivery,Aarav Reddy,South,Shampoo,Delivered,2025-05-04
+CUST0092,Other,30,Bhubaneswar,Beauty,2026-05-07,4,499,1996,Cash on Delivery,Lakshmi Singh,East,Sunscreen,Shipped,2026-05-03
+CUST0208,Male,45,Chandigarh,Beauty,2026-06-15,1,249,249,Credit Card,Sneha Gupta,North,Face Wash,Returned,2026-06-10
+CUST0135,Female,47,Coimbatore,Beauty,2025-11-06,4,249,996,Debit Card,Deepak Kumar,South,Face Wash,Returned,2025-11-04
+CUST0076,Other,22,Coimbatore,Electronics,2026-06-13,1,1299,1299,Cash on Delivery,Varun Sharma,South,Power Bank,Delivered,2026-06-07
+CUST0066,Other,19,Patna,Electronics,2025-07-12,2,899,1798,Cash on Delivery,Varun Kumar,East,USB Keyboard,Delivered,2025-07-06
+CUST0151,Other,34,Patna,Home & Kitchen,2025-07-10,2,399,798,Net Banking,Manoj Nair,East,Water Bottle,Processing,2025-07-09
+CUST0112,Male,43,Kolkata,Electronics,2026-11-10,2,599,1198,Cash on Delivery,Nithya Sharma,East,Wireless Mouse,Delivered,2026-11-03
+CUST0159,Other,61,Ahmedabad,Beauty,2025-05-11,1,299,299,UPI,Pooja Singh,West,Shampoo,Delivered,2025-05-09
+CUST0220,Female,59,Jaipur,Clothing,2026-10-07,4,1299,5196,Cash on Delivery,Aarav Reddy,North,Jeans,Delivered,2026-10-04
+CUST0109,Male,27,Coimbatore,Beauty,2025-01-28,4,499,1996,Credit Card,Aarav Kumar,South,Sunscreen,Shipped,2025-01-21
+CUST0014,Male,58,Guwahati,Beauty,2026-08-20,4,499,1996,Cash on Delivery,Rohan Sharma,East,Sunscreen,Delivered,2026-08-16
+CUST0060,Male,45,Surat,Books,2025-03-11,5,699,3495,Cash on Delivery,Priya Rao,West,Data Analytics,Cancelled,2025-03-07
+CUST0127,Female,62,Mumbai,Beauty,2025-10-25,2,249,498,Cash on Delivery,Pooja Singh,West,Face Wash,Delivered,2025-10-22
+CUST0151,Other,60,Bengaluru,Beauty,2026-02-10,3,399,1197,Debit Card,Rohan Gupta,South,Moisturizer,Processing,2026-02-04
+CUST0160,Other,65,Pune,Electronics,2025-06-30,2,899,1798,Cash on Delivery,Vikram Iyer,West,USB Keyboard,Delivered,2025-06-27
+CUST0242,Male,31,Chandigarh,Books,2026-01-07,1,450,450,Credit Card,Isha Iyer,North,Python Basics,Delivered,2026-01-03
+CUST0207,Female,25,Chennai,Books,2026-08-02,1,550,550,Debit Card,Rahul Singh,South,SQL Guide,Delivered,2026-07-30
+CUST0198,Male,62,Kolkata,Books,2025-02-28,1,299,299,UPI,Nithya Iyer,East,Novel,Processing,2025-02-21
+CUST0211,Other,24,Delhi,Clothing,2026-01-08,2,499,998,Cash on Delivery,Nithya Sharma,North,T-Shirt,Processing,2026-01-06
+CUST0040,Male,25,Mumbai,Clothing,2025-01-10,4,1999,7996,Cash on Delivery,Sneha Singh,West,Jacket,Processing,2025-01-07
+CUST0130,Female,41,Patna,Beauty,2025-06-11,2,299,598,Credit Card,Ananya Kumar,East,Shampoo,Processing,2025-06-05
+CUST0236,Other,61,Surat,Home & Kitchen,2025-05-30,4,2899,11596,Net Banking,Kavya Nair,West,Mixer Grinder,Processing,2025-05-30
+CUST0087,Male,45,Delhi,Electronics,2026-11-10,1,899,899,UPI,Rohan Das,North,USB Keyboard,Cancelled,2026-11-08
+CUST0103,Other,65,Guwahati,Home & Kitchen,2025-10-16,1,1599,1599,Cash on Delivery,Nithya Iyer,East,Cookware Set,Processing,2025-10-14
+CUST0179,Male,37,Coimbatore,Electronics,2025-12-15,5,599,2995,Credit Card,Sneha Das,South,Wireless Mouse,Processing,2025-12-09
+CUST0024,Female,51,Bhubaneswar,Home & Kitchen,2025-02-02,1,399,399,Debit Card,Deepak Rao,East,Water Bottle,Delivered,2025-01-29
+CUST0188,Female,58,Mumbai,Books,2025-02-19,1,699,699,Net Banking,Priya Singh,West,Data Analytics,Delivered,2025-02-18
+CUST0087,Other,63,Chandigarh,Books,2025-12-29,2,299,598,Net Banking,Meena Gupta,North,Novel,Delivered,2025-12-25
+CUST0134,Female,51,Coimbatore,Books,2026-04-12,3,550,1650,Cash on Delivery,Meena Kumar,South,SQL Guide,Delivered,2026-04-11
+CUST0024,Male,48,Mumbai,Clothing,2026-01-20,1,1999,1999,Net Banking,Priya Das,West,Jacket,Shipped,2026-01-14
+CUST0150,Female,62,Ahmedabad,Beauty,2025-05-30,2,499,998,Cash on Delivery,Isha Das,West,Sunscreen,Delivered,2025-05-28
+CUST0178,Female,20,Chennai,Clothing,2025-05-08,3,1799,5397,Debit Card,Vikram Nair,South,Sneakers,Delivered,2025-05-02
+CUST0134,Female,37,Kolkata,Home & Kitchen,2026-05-13,3,1599,4797,Credit Card,Arjun Kumar,East,Cookware Set,Processing,2026-05-13
+CUST0240,Male,29,Mumbai,Beauty,2026-07-20,1,249,249,UPI,Divya Iyer,West,Face Wash,Delivered,2026-07-15
+CUST0147,Female,39,Surat,Beauty,2025-05-18,5,499,2495,Cash on Delivery,Divya Gupta,West,Sunscreen,Delivered,2025-05-16
+CUST0039,Other,60,Surat,Books,2025-09-02,4,399,1596,UPI,Rohan Kumar,West,Business Studies,Delivered,2025-08-27
+CUST0166,Other,19,Ahmedabad,Books,2026-10-24,5,699,3495,UPI,Rahul Patel,West,Data Analytics,Shipped,2026-10-23
+CUST0246,Male,48,Chennai,Books,2026-11-08,1,450,450,Debit Card,Varun Rao,South,Python Basics,Returned,2026-11-06
+CUST0213,Male,52,Bengaluru,Books,2026-08-27,4,699,2796,UPI,Varun Nair,South,Data Analytics,Delivered,2026-08-27
+CUST0047,Other,38,Guwahati,Beauty,2025-04-29,1,299,299,Debit Card,Kavya Sharma,East,Shampoo,Delivered,2025-04-28
+CUST0066,Female,44,Bengaluru,Clothing,2025-12-02,5,499,2495,UPI,Rahul Patel,South,T-Shirt,Delivered,2025-11-30
+CUST0026,Female,38,Guwahati,Home & Kitchen,2025-02-26,1,999,999,Net Banking,Rohan Patel,East,Bedsheet,Delivered,2025-02-23
+CUST0131,Male,35,Coimbatore,Electronics,2026-07-27,4,2499,9996,UPI,Deepak Das,South,Smart Watch,Delivered,2026-07-21
+CUST0234,Other,55,Pune,Electronics,2026-11-01,5,1499,7495,Cash on Delivery,Aarav Iyer,West,Bluetooth Headphones,Delivered,2026-10-30
+CUST0217,Male,41,Mumbai,Books,2026-07-11,2,550,1100,Net Banking,Deepak Reddy,West,SQL Guide,Returned,2026-07-05
+CUST0001,Female,59,Mumbai,Clothing,2026-05-13,1,499,499,Cash on Delivery,Manoj Gupta,West,T-Shirt,Shipped,2026-05-09
+CUST0150,Male,28,Bhubaneswar,Books,2025-11-05,1,299,299,UPI,Deepak Iyer,East,Novel,Delivered,2025-11-04
+CUST0225,Other,50,Hyderabad,Home & Kitchen,2026-04-13,3,1599,4797,Debit Card,Kavya Reddy,South,Cookware Set,Delivered,2026-04-09
+CUST0118,Male,62,Bhubaneswar,Clothing,2026-05-03,5,499,2495,Credit Card,Pooja Singh,East,T-Shirt,Cancelled,2026-05-03
+CUST0196,Male,59,Surat,Electronics,2026-11-26,1,1299,1299,Debit Card,Sanjay Rao,West,Power Bank,Shipped,2026-11-19
+CUST0100,Male,47,Ahmedabad,Home & Kitchen,2025-01-13,4,399,1596,Debit Card,Ananya Sharma,West,Water Bottle,Processing,2025-01-10
+CUST0024,Other,32,Bhubaneswar,Clothing,2025-02-11,3,1999,5997,Net Banking,Pooja Iyer,East,Jacket,Delivered,2025-02-07
+CUST0051,Female,54,Chennai,Books,2026-07-23,2,399,798,Net Banking,Sanjay Kumar,South,Business Studies,Shipped,2026-07-20
+CUST0151,Male,34,Chennai,Books,2025-10-11,5,550,2750,UPI,Arjun Kumar,South,SQL Guide,Processing,2025-10-08
+CUST0001,Female,45,Guwahati,Beauty,2026-12-05,1,299,299,Net Banking,Kavya Sharma,East,Shampoo,Delivered,2026-11-28
+CUST0013,Other,46,Jaipur,Home & Kitchen,2025-07-24,4,2899,11596,Net Banking,Karthik Das,North,Mixer Grinder,Delivered,2025-07-19
+CUST0177,Male,30,Jaipur,Clothing,2025-03-07,3,899,2697,Cash on Delivery,Kavya Kumar,North,Kurti,Delivered,2025-03-06
+CUST0216,Male,48,Lucknow,Clothing,2025-12-11,1,899,899,Net Banking,Karthik Reddy,North,Kurti,Cancelled,2025-12-08
+CUST0161,Male,23,Mumbai,Electronics,2025-11-18,4,599,2396,UPI,Manoj Gupta,West,Wireless Mouse,Processing,2025-11-17
+CUST0078,Male,24,Mumbai,Electronics,2025-11-04,1,1299,1299,Net Banking,Pooja Das,West,Power Bank,Delivered,2025-10-29
+CUST0222,Male,47,Pune,Beauty,2026-09-29,4,499,1996,UPI,Pooja Gupta,West,Sunscreen,Delivered,2026-09-28
+CUST0151,Male,18,Ahmedabad,Books,2025-07-20,5,450,2250,Debit Card,Vikram Kumar,West,Python Basics,Shipped,2025-07-18
+CUST0124,Male,33,Guwahati,Clothing,2025-05-15,1,499,499,Net Banking,Pooja Nair,East,T-Shirt,Shipped,2025-05-11
+CUST0150,Male,48,Patna,Home & Kitchen,2025-10-31,3,549,1647,Net Banking,Nithya Patel,East,Storage Box,Returned,2025-10-26
+CUST0061,Male,45,Chennai,Home & Kitchen,2026-10-21,2,399,798,Debit Card,Deepak Rao,South,Water Bottle,Processing,2026-10-18
+CUST0178,Other,39,Coimbatore,Books,2026-09-27,3,299,897,Credit Card,Manoj Gupta,South,Novel,Delivered,2026-09-23
+CUST0225,Male,18,Chandigarh,Clothing,2026-10-04,4,1299,5196,Debit Card,Priya Nair,North,Jeans,Delivered,2026-10-01
+CUST0103,Female,18,Pune,Electronics,2026-07-24,1,2499,2499,Cash on Delivery,Ananya Sharma,West,Smart Watch,Delivered,2026-07-23
+CUST0012,Male,36,Hyderabad,Clothing,2025-07-03,3,1299,3897,Credit Card,Aarav Reddy,South,Jeans,Processing,2025-06-28
+CUST0006,Male,19,Bengaluru,Clothing,2025-12-16,1,1999,1999,Credit Card,Ananya Iyer,South,Jacket,Delivered,2025-12-13
+CUST0170,Other,45,Patna,Electronics,2025-05-17,2,599,1198,Cash on Delivery,Ananya Rao,East,Wireless Mouse,Delivered,2025-05-14
+CUST0154,Male,57,Patna,Books,2025-10-31,5,550,2750,UPI,Kavya Reddy,East,SQL Guide,Delivered,2025-10-29
+CUST0218,Female,31,Bhubaneswar,Electronics,2025-03-10,5,899,4495,Net Banking,Deepak Gupta,East,USB Keyboard,Delivered,2025-03-08
+CUST0133,Female,63,Guwahati,Home & Kitchen,2026-05-29,4,549,2196,Cash on Delivery,Manoj Patel,East,Storage Box,Delivered,2026-05-22
+CUST0057,Male,43,Jaipur,Clothing,2026-01-24,4,899,3596,Debit Card,Vikram Nair,North,Kurti,Cancelled,2026-01-22
+CUST0035,Female,51,Kolkata,Home & Kitchen,2025-02-19,5,399,1995,Debit Card,Rahul Iyer,East,Water Bottle,Delivered,2025-02-12
+CUST0120,Female,49,Surat,Home & Kitchen,2025-01-28,4,1599,6396,Debit Card,Kavya Das,West,Cookware Set,Delivered,2025-01-26
+CUST0231,Other,50,Lucknow,Books,2025-08-23,3,450,1350,Debit Card,Rahul Iyer,North,Python Basics,Delivered,2025-08-22
+CUST0086,Female,37,Jaipur,Home & Kitchen,2025-05-26,5,399,1995,Debit Card,Vikram Singh,North,Water Bottle,Delivered,2025-05-22
+CUST0201,Other,59,Patna,Electronics,2025-06-08,5,899,4495,Credit Card,Sanjay Das,East,USB Keyboard,Delivered,2025-06-02
+CUST0133,Female,64,Pune,Beauty,2025-11-20,1,299,299,Cash on Delivery,Varun Rao,West,Shampoo,Delivered,2025-11-17
+CUST0116,Female,26,Coimbatore,Books,2025-01-17,3,550,1650,Debit Card,Nithya Sharma,South,SQL Guide,Processing,2025-01-10
+CUST0108,Other,52,Bhubaneswar,Home & Kitchen,2025-01-24,5,1599,7995,Credit Card,Kavya Das,East,Cookware Set,Cancelled,2025-01-24
+CUST0098,Male,52,Guwahati,Beauty,2025-04-27,4,399,1596,Cash on Delivery,Vikram Das,East,Moisturizer,Shipped,2025-04-22
+CUST0044,Male,20,Kolkata,Books,2025-07-14,1,399,399,Cash on Delivery,Lakshmi Rao,East,Business Studies,Delivered,2025-07-11
+CUST0060,Male,47,Bhubaneswar,Electronics,2025-01-14,5,2499,12495,Cash on Delivery,Divya Rao,East,Smart Watch,Delivered,2025-01-12
+CUST0029,Female,48,Pune,Electronics,2025-05-17,2,899,1798,Cash on Delivery,Arjun Rao,West,USB Keyboard,Delivered,2025-05-14
+CUST0151,Other,61,Hyderabad,Beauty,2025-01-10,2,299,598,Cash on Delivery,Vikram Rao,South,Shampoo,Delivered,2025-01-08
+CUST0234,Female,47,Hyderabad,Books,2025-10-29,1,450,450,Debit Card,Varun Nair,South,Python Basics,Delivered,2025-10-22
+CUST0107,Other,64,Pune,Beauty,2026-11-08,4,499,1996,UPI,Meena Patel,West,Sunscreen,Shipped,2026-11-06
+CUST0062,Other,52,Mumbai,Home & Kitchen,2026-05-27,2,2899,5798,Net Banking,Ananya Iyer,West,Mixer Grinder,Returned,2026-05-21
+CUST0020,Female,44,Lucknow,Beauty,2025-08-01,3,399,1197,UPI,Lakshmi Rao,North,Moisturizer,Delivered,2025-08-01
+CUST0088,Female,20,Surat,Electronics,2025-05-25,1,2499,2499,Cash on Delivery,Sanjay Reddy,West,Smart Watch,Shipped,2025-05-20
+CUST0018,Other,33,Surat,Beauty,2025-10-15,4,399,1596,UPI,Rahul Rao,West,Moisturizer,Delivered,2025-10-13
+CUST0076,Other,43,Jaipur,Clothing,2026-11-29,1,499,499,Debit Card,Lakshmi Rao,North,T-Shirt,Delivered,2026-11-25
+CUST0183,Male,46,Bengaluru,Electronics,2026-02-08,1,1299,1299,Net Banking,Priya Rao,South,Power Bank,Delivered,2026-02-04
+CUST0198,Male,41,Delhi,Clothing,2025-01-23,1,1299,1299,UPI,Sanjay Reddy,North,Jeans,Delivered,2025-01-17
+CUST0175,Male,60,Bhubaneswar,Clothing,2026-03-03,1,1299,1299,Debit Card,Rahul Reddy,East,Jeans,Processing,2026-03-02
+CUST0240,Female,25,Bengaluru,Clothing,2026-01-06,1,1299,1299,Cash on Delivery,Nithya Das,South,Jeans,Delivered,2026-01-01
+CUST0100,Male,22,Kolkata,Home & Kitchen,2025-02-15,3,549,1647,Cash on Delivery,Vikram Nair,East,Storage Box,Cancelled,2025-02-14
+CUST0027,Male,34,Guwahati,Electronics,2026-10-15,3,1299,3897,Credit Card,Nithya Gupta,East,Power Bank,Shipped,2026-10-09
+CUST0163,Male,39,Bhubaneswar,Electronics,2026-04-11,5,1299,6495,Credit Card,Rohan Nair,East,Power Bank,Delivered,2026-04-05
+CUST0006,Female,33,Jaipur,Beauty,2025-03-23,5,399,1995,Cash on Delivery,Pooja Kumar,North,Moisturizer,Delivered,2025-03-23
+CUST0039,Other,20,Bhubaneswar,Clothing,2025-12-05,4,1799,7196,UPI,Sanjay Reddy,East,Sneakers,Delivered,2025-12-03
+CUST0193,Other,39,Ahmedabad,Home & Kitchen,2026-07-07,2,399,798,Credit Card,Aarav Reddy,West,Water Bottle,Cancelled,2026-07-07
+CUST0134,Female,58,Coimbatore,Electronics,2025-03-16,4,599,2396,Credit Card,Rohan Patel,South,Wireless Mouse,Delivered,2025-03-13
+CUST0024,Other,31,Bengaluru,Clothing,2026-03-20,1,1799,1799,Credit Card,Ananya Gupta,South,Sneakers,Delivered,2026-03-13
+CUST0046,Female,36,Coimbatore,Books,2025-10-13,2,399,798,Debit Card,Pooja Reddy,South,Business Studies,Delivered,2025-10-06
+CUST0043,Female,50,Surat,Books,2026-05-09,2,399,798,Cash on Delivery,Isha Nair,West,Business Studies,Processing,2026-05-09
+CUST0153,Other,64,Lucknow,Clothing,2026-04-24,4,899,3596,Cash on Delivery,Nithya Patel,North,Kurti,Delivered,2026-04-20
+CUST0086,Male,27,Mumbai,Clothing,2026-06-02,1,499,499,Cash on Delivery,Arjun Nair,West,T-Shirt,Delivered,2026-05-28
+CUST0099,Other,55,Ahmedabad,Electronics,2025-05-14,1,899,899,Credit Card,Isha Iyer,West,USB Keyboard,Cancelled,2025-05-08
+CUST0246,Other,63,Coimbatore,Beauty,2026-11-04,1,299,299,Credit Card,Karthik Singh,South,Shampoo,Cancelled,2026-10-29
+CUST0009,Other,60,Coimbatore,Clothing,2026-04-14,5,899,4495,Net Banking,Sneha Sharma,South,Kurti,Delivered,2026-04-12
+CUST0030,Female,63,Chennai,Books,2025-07-19,5,450,2250,Cash on Delivery,Rahul Das,South,Python Basics,Delivered,2025-07-13
+CUST0129,Other,37,Patna,Beauty,2026-10-19,1,249,249,Debit Card,Nithya Das,East,Face Wash,Processing,2026-10-14
+CUST0179,Male,49,Coimbatore,Electronics,2026-03-10,1,599,599,Cash on Delivery,Divya Sharma,South,Wireless Mouse,Shipped,2026-03-04
+CUST0096,Male,49,Bengaluru,Clothing,2026-04-10,1,1799,1799,UPI,Ananya Patel,South,Sneakers,Delivered,2026-04-07
+CUST0067,Other,57,Bengaluru,Electronics,2025-10-29,1,1499,1499,Debit Card,Kavya Nair,South,Bluetooth Headphones,Delivered,2025-10-28
+CUST0008,Female,49,Lucknow,Electronics,2025-09-30,1,599,599,UPI,Varun Reddy,North,Wireless Mouse,Shipped,2025-09-30
+CUST0134,Other,51,Jaipur,Home & Kitchen,2025-12-18,4,999,3996,Debit Card,Aarav Das,North,Bedsheet,Delivered,2025-12-12
+CUST0241,Female,57,Bhubaneswar,Electronics,2025-04-13,3,2499,7497,Cash on Delivery,Sneha Das,East,Smart Watch,Delivered,2025-04-13
+CUST0155,Female,62,Chennai,Clothing,2026-10-03,4,899,3596,Credit Card,Lakshmi Rao,South,Kurti,Delivered,2026-09-26
+CUST0005,Other,38,Lucknow,Beauty,2026-05-18,5,399,1995,UPI,Sneha Sharma,North,Moisturizer,Processing,2026-05-12
+CUST0241,Other,42,Guwahati,Home & Kitchen,2025-05-27,2,549,1098,UPI,Isha Kumar,East,Storage Box,Delivered,2025-05-27
+CUST0044,Female,60,Guwahati,Books,2025-08-07,2,550,1100,UPI,Manoj Kumar,East,SQL Guide,Processing,2025-08-05
+CUST0184,Female,42,Chandigarh,Home & Kitchen,2026-11-20,3,399,1197,UPI,Aarav Patel,North,Water Bottle,Returned,2026-11-13
+CUST0024,Other,56,Coimbatore,Electronics,2026-02-01,4,2499,9996,Credit Card,Rohan Reddy,South,Smart Watch,Processing,2026-01-26
+CUST0075,Male,39,Kolkata,Books,2026-08-15,1,550,550,Debit Card,Rahul Kumar,East,SQL Guide,Delivered,2026-08-10
+CUST0080,Other,30,Mumbai,Beauty,2026-01-11,3,499,1497,Net Banking,Priya Gupta,West,Sunscreen,Delivered,2026-01-09
+CUST0102,Female,38,Chennai,Clothing,2026-06-03,2,899,1798,Debit Card,Aarav Rao,South,Kurti,Delivered,2026-05-27
+CUST0154,Other,62,Chennai,Electronics,2026-05-08,5,2499,12495,Cash on Delivery,Rohan Iyer,South,Smart Watch,Delivered,2026-05-05
+CUST0040,Other,65,Lucknow,Electronics,2026-02-10,4,1499,5996,Credit Card,Vikram Reddy,North,Bluetooth Headphones,Returned,2026-02-06
+CUST0087,Female,43,Chandigarh,Beauty,2025-10-21,5,249,1245,Credit Card,Kavya Nair,North,Face Wash,Shipped,2025-10-17
+CUST0034,Male,63,Mumbai,Home & Kitchen,2026-08-17,2,999,1998,Cash on Delivery,Rohan Gupta,West,Bedsheet,Delivered,2026-08-15
+CUST0054,Other,59,Bhubaneswar,Electronics,2025-04-17,5,2499,12495,Cash on Delivery,Vikram Reddy,East,Smart Watch,Delivered,2025-04-15
+CUST0025,Male,21,Chennai,Electronics,2026-09-06,3,1299,3897,Cash on Delivery,Sneha Nair,South,Power Bank,Returned,2026-08-31
+CUST0031,Female,37,Chennai,Books,2026-11-19,4,550,2200,Cash on Delivery,Meena Das,South,SQL Guide,Processing,2026-11-18
+CUST0095,Male,23,Guwahati,Electronics,2025-08-19,5,899,4495,Net Banking,Aarav Kumar,East,USB Keyboard,Shipped,2025-08-19
+CUST0178,Male,42,Ahmedabad,Beauty,2026-08-11,3,499,1497,UPI,Lakshmi Gupta,West,Sunscreen,Delivered,2026-08-09
+CUST0209,Other,52,Coimbatore,Books,2026-06-17,1,399,399,Credit Card,Aarav Das,South,Business Studies,Processing,2026-06-16
+CUST0221,Male,53,Jaipur,Beauty,2025-02-12,1,299,299,Credit Card,Pooja Patel,North,Shampoo,Shipped,2025-02-10
+CUST0218,Male,50,Lucknow,Home & Kitchen,2025-07-01,5,1599,7995,UPI,Priya Kumar,North,Cookware Set,Returned,2025-06-25
+CUST0012,Other,52,Hyderabad,Beauty,2026-05-23,5,399,1995,Debit Card,Deepak Iyer,South,Moisturizer,Delivered,2026-05-18
+CUST0170,Male,30,Chennai,Clothing,2025-05-21,2,899,1798,Debit Card,Priya Reddy,South,Kurti,Shipped,2025-05-18
+CUST0020,Female,42,Coimbatore,Clothing,2025-03-31,4,1999,7996,Credit Card,Nithya Iyer,South,Jacket,Shipped,2025-03-27
+CUST0162,Other,41,Chennai,Books,2025-06-23,5,299,1495,Debit Card,Karthik Reddy,South,Novel,Processing,2025-06-17
+CUST0007,Male,35,Surat,Electronics,2026-07-22,1,1299,1299,UPI,Pooja Reddy,West,Power Bank,Delivered,2026-07-16
+CUST0200,Male,35,Patna,Electronics,2025-08-22,4,599,2396,UPI,Karthik Patel,East,Wireless Mouse,Returned,2025-08-16
+CUST0151,Other,40,Hyderabad,Books,2025-10-06,5,699,3495,Credit Card,Isha Kumar,South,Data Analytics,Cancelled,2025-10-05
+CUST0047,Other,56,Guwahati,Beauty,2025-05-15,5,499,2495,Net Banking,Sneha Rao,East,Sunscreen,Delivered,2025-05-11
+CUST0037,Other,35,Bengaluru,Electronics,2026-12-02,2,2499,4998,Credit Card,Sanjay Gupta,South,Smart Watch,Processing,2026-11-26
+CUST0205,Female,35,Ahmedabad,Beauty,2025-11-10,2,1199,2398,Cash on Delivery,Manoj Rao,West,Perfume,Cancelled,2025-11-09
+CUST0163,Other,33,Kolkata,Electronics,2025-03-01,5,1499,7495,Net Banking,Rahul Kumar,East,Bluetooth Headphones,Processing,2025-02-28
+CUST0247,Other,26,Mumbai,Beauty,2026-11-26,5,499,2495,Net Banking,Kavya Rao,West,Sunscreen,Delivered,2026-11-25
+CUST0183,Other,40,Chennai,Clothing,2025-02-20,5,1799,8995,Net Banking,Kavya Rao,South,Sneakers,Returned,2025-02-13
+CUST0020,Other,40,Bengaluru,Electronics,2026-01-26,4,899,3596,UPI,Sneha Patel,South,USB Keyboard,Delivered,2026-01-24
+CUST0213,Female,37,Bhubaneswar,Beauty,2025-08-07,3,299,897,Net Banking,Nithya Kumar,East,Shampoo,Processing,2025-08-07
+CUST0237,Male,47,Pune,Books,2025-12-31,1,399,399,Debit Card,Divya Rao,West,Business Studies,Shipped,2025-12-31
+CUST0028,Other,29,Patna,Beauty,2025-04-20,1,299,299,UPI,Aarav Singh,East,Shampoo,Delivered,2025-04-14
+CUST0032,Male,60,Coimbatore,Home & Kitchen,2026-02-14,4,399,1596,Cash on Delivery,Isha Sharma,South,Water Bottle,Delivered,2026-02-09
+CUST0028,Male,26,Hyderabad,Home & Kitchen,2026-01-06,1,999,999,Debit Card,Manoj Nair,South,Bedsheet,Delivered,2026-01-03
+CUST0102,Male,28,Jaipur,Clothing,2025-05-08,3,1999,5997,Cash on Delivery,Kavya Singh,North,Jacket,Delivered,2025-05-02
+CUST0193,Other,65,Hyderabad,Beauty,2025-04-21,1,399,399,Debit Card,Sanjay Rao,South,Moisturizer,Delivered,2025-04-21
+CUST0014,Other,65,Jaipur,Electronics,2025-10-28,4,899,3596,Cash on Delivery,Rohan Das,North,USB Keyboard,Delivered,2025-10-24
+CUST0187,Male,35,Bengaluru,Electronics,2026-11-20,2,2499,4998,UPI,Deepak Patel,South,Smart Watch,Delivered,2026-11-14
+CUST0219,Male,25,Bengaluru,Clothing,2025-10-11,1,1999,1999,Cash on Delivery,Varun Patel,South,Jacket,Cancelled,2025-10-08
+CUST0024,Female,51,Jaipur,Home & Kitchen,2025-12-17,2,399,798,Net Banking,Priya Das,North,Water Bottle,Delivered,2025-12-11
+CUST0078,Female,35,Mumbai,Home & Kitchen,2025-11-24,2,999,1998,UPI,Lakshmi Iyer,West,Bedsheet,Delivered,2025-11-24
+CUST0055,Female,56,Lucknow,Electronics,2025-09-23,2,899,1798,Debit Card,Divya Nair,North,USB Keyboard,Delivered,2025-09-16
+CUST0172,Male,39,Delhi,Home & Kitchen,2026-07-01,5,1599,7995,Debit Card,Aarav Rao,North,Cookware Set,Delivered,2026-06-26
+CUST0023,Other,65,Coimbatore,Books,2026-08-27,1,450,450,Cash on Delivery,Lakshmi Patel,South,Python Basics,Delivered,2026-08-24
+CUST0242,Female,37,Delhi,Beauty,2025-06-07,5,399,1995,Cash on Delivery,Nithya Gupta,North,Moisturizer,Delivered,2025-06-07
+CUST0230,Other,63,Patna,Electronics,2026-05-16,1,899,899,Net Banking,Sneha Nair,East,USB Keyboard,Delivered,2026-05-10
+CUST0154,Female,20,Jaipur,Books,2026-02-19,2,450,900,Net Banking,Karthik Patel,North,Python Basics,Shipped,2026-02-12
+CUST0113,Other,42,Jaipur,Beauty,2025-08-02,3,1199,3597,Net Banking,Deepak Das,North,Perfume,Delivered,2025-07-31
+CUST0226,Other,63,Chennai,Books,2025-08-18,3,699,2097,Net Banking,Deepak Nair,South,Data Analytics,Processing,2025-08-14
+CUST0058,Male,36,Jaipur,Electronics,2025-05-21,3,1499,4497,UPI,Priya Rao,North,Bluetooth Headphones,Cancelled,2025-05-17
+CUST0137,Other,40,Bengaluru,Books,2025-03-31,3,699,2097,Cash on Delivery,Lakshmi Sharma,South,Data Analytics,Processing,2025-03-27
+CUST0015,Male,64,Patna,Home & Kitchen,2025-01-18,3,399,1197,Cash on Delivery,Aarav Singh,East,Water Bottle,Processing,2025-01-17
+CUST0210,Female,35,Bhubaneswar,Clothing,2025-06-16,4,1799,7196,Cash on Delivery,Manoj Reddy,East,Sneakers,Delivered,2025-06-09
+CUST0231,Female,29,Bhubaneswar,Beauty,2025-07-20,2,399,798,Credit Card,Isha Kumar,East,Moisturizer,Cancelled,2025-07-13
+CUST0080,Female,61,Kolkata,Books,2025-05-28,1,550,550,Cash on Delivery,Ananya Patel,East,SQL Guide,Delivered,2025-05-27
+CUST0186,Other,18,Mumbai,Books,2026-01-29,4,450,1800,UPI,Deepak Patel,West,Python Basics,Delivered,2026-01-29
+CUST0064,Male,58,Jaipur,Books,2025-04-24,1,450,450,UPI,Rahul Iyer,North,Python Basics,Cancelled,2025-04-19
+CUST0123,Male,37,Bengaluru,Home & Kitchen,2025-09-07,2,999,1998,Debit Card,Varun Nair,South,Bedsheet,Delivered,2025-09-07
+CUST0212,Other,36,Delhi,Electronics,2025-05-26,4,1299,5196,UPI,Priya Kumar,North,Power Bank,Cancelled,2025-05-26
+CUST0099,Other,36,Coimbatore,Clothing,2026-05-21,1,1999,1999,Credit Card,Arjun Singh,South,Jacket,Returned,2026-05-19
+CUST0092,Female,25,Lucknow,Home & Kitchen,2026-09-14,1,2899,2899,Net Banking,Rahul Gupta,North,Mixer Grinder,Delivered,2026-09-12
+CUST0174,Other,61,Bhubaneswar,Home & Kitchen,2025-12-24,3,549,1647,Cash on Delivery,Kavya Patel,East,Storage Box,Delivered,2025-12-23
+CUST0208,Male,59,Patna,Clothing,2026-02-11,2,899,1798,Cash on Delivery,Rahul Sharma,East,Kurti,Processing,2026-02-04
+CUST0148,Male,23,Delhi,Home & Kitchen,2026-02-04,2,399,798,Cash on Delivery,Kavya Iyer,North,Water Bottle,Delivered,2026-01-30
+CUST0155,Other,33,Surat,Beauty,2026-06-01,5,499,2495,Credit Card,Rohan Patel,West,Sunscreen,Delivered,2026-05-25
+CUST0149,Other,62,Mumbai,Clothing,2026-01-06,2,499,998,UPI,Kavya Rao,West,T-Shirt,Delivered,2026-01-06
+CUST0246,Male,40,Guwahati,Home & Kitchen,2026-04-19,3,399,1197,Net Banking,Arjun Kumar,East,Water Bottle,Processing,2026-04-17
+CUST0054,Other,26,Pune,Electronics,2025-02-02,4,1499,5996,UPI,Meena Sharma,West,Bluetooth Headphones,Delivered,2025-01-27
+CUST0215,Male,27,Chandigarh,Home & Kitchen,2025-09-09,1,399,399,Cash on Delivery,Pooja Patel,North,Water Bottle,Delivered,2025-09-08
+CUST0121,Other,37,Bengaluru,Beauty,2026-03-31,3,499,1497,Credit Card,Arjun Rao,South,Sunscreen,Delivered,2026-03-31
+CUST0155,Male,18,Delhi,Beauty,2026-07-26,4,499,1996,Net Banking,Ananya Rao,North,Sunscreen,Cancelled,2026-07-22
+CUST0109,Male,51,Bhubaneswar,Beauty,2026-02-15,2,399,798,Credit Card,Ananya Iyer,East,Moisturizer,Delivered,2026-02-15
+CUST0123,Female,28,Chandigarh,Electronics,2025-07-23,4,2499,9996,UPI,Rohan Das,North,Smart Watch,Delivered,2025-07-19
+CUST0008,Male,52,Patna,Electronics,2026-09-04,2,599,1198,Debit Card,Meena Iyer,East,Wireless Mouse,Processing,2026-09-04
+CUST0164,Female,23,Bengaluru,Books,2026-08-08,1,299,299,Debit Card,Priya Reddy,South,Novel,Delivered,2026-08-01
+CUST0003,Female,50,Lucknow,Clothing,2026-01-02,4,899,3596,UPI,Sneha Iyer,North,Kurti,Processing,2025-12-31
+CUST0230,Other,27,Guwahati,Electronics,2026-05-04,4,1299,5196,Credit Card,Deepak Kumar,East,Power Bank,Delivered,2026-05-04
+CUST0227,Male,61,Mumbai,Clothing,2026-06-18,5,1299,6495,Credit Card,Rahul Reddy,West,Jeans,Delivered,2026-06-13
+CUST0093,Male,63,Patna,Beauty,2026-09-19,2,399,798,Net Banking,Pooja Das,East,Moisturizer,Returned,2026-09-18
+CUST0207,Female,53,Mumbai,Electronics,2026-04-16,1,899,899,Debit Card,Aarav Patel,West,USB Keyboard,Delivered,2026-04-11
+CUST0072,Female,23,Chennai,Electronics,2025-09-29,4,1499,5996,Cash on Delivery,Varun Singh,South,Bluetooth Headphones,Returned,2025-09-22
+CUST0249,Male,41,Chennai,Home & Kitchen,2026-09-29,4,999,3996,Net Banking,Varun Nair,South,Bedsheet,Delivered,2026-09-27
+CUST0022,Female,34,Patna,Electronics,2025-09-08,1,1299,1299,UPI,Kavya Rao,East,Power Bank,Delivered,2025-09-08
+CUST0041,Male,32,Guwahati,Beauty,2025-12-31,1,499,499,Net Banking,Varun Das,East,Sunscreen,Delivered,2025-12-24
+CUST0022,Female,45,Mumbai,Clothing,2025-03-13,3,1999,5997,Net Banking,Ananya Kumar,West,Jacket,Delivered,2025-03-08
+CUST0180,Female,47,Pune,Electronics,2026-04-29,2,1299,2598,Debit Card,Isha Kumar,West,Power Bank,Shipped,2026-04-27
+CUST0016,Female,31,Chandigarh,Electronics,2026-03-14,1,1499,1499,Credit Card,Sneha Das,North,Bluetooth Headphones,Delivered,2026-03-10
+CUST0018,Male,37,Jaipur,Beauty,2025-08-12,5,499,2495,UPI,Karthik Das,North,Sunscreen,Delivered,2025-08-08
+CUST0088,Male,40,Chandigarh,Beauty,2026-07-05,4,499,1996,Cash on Delivery,Divya Patel,North,Sunscreen,Returned,2026-07-03
+CUST0211,Other,30,Guwahati,Electronics,2025-06-03,5,1299,6495,Debit Card,Aarav Rao,East,Power Bank,Shipped,2025-05-29
+CUST0230,Female,38,Jaipur,Electronics,2026-06-18,3,899,2697,Credit Card,Manoj Patel,North,USB Keyboard,Returned,2026-06-18
+CUST0010,Female,62,Mumbai,Books,2026-01-25,5,550,2750,Credit Card,Vikram Reddy,West,SQL Guide,Delivered,2026-01-22
+CUST0209,Female,37,Lucknow,Books,2026-11-03,4,450,1800,Debit Card,Sneha Sharma,North,Python Basics,Delivered,2026-10-27
+CUST0134,Male,47,Guwahati,Beauty,2026-07-23,2,299,598,Cash on Delivery,Rohan Kumar,East,Shampoo,Delivered,2026-07-21
+CUST0163,Male,23,Guwahati,Electronics,2026-09-30,1,599,599,Net Banking,Divya Gupta,East,Wireless Mouse,Delivered,2026-09-24
+CUST0129,Other,36,Chandigarh,Beauty,2026-04-17,2,399,798,Cash on Delivery,Varun Sharma,North,Moisturizer,Delivered,2026-04-11
+CUST0248,Other,63,Lucknow,Beauty,2025-08-22,3,249,747,Debit Card,Manoj Das,North,Face Wash,Delivered,2025-08-18
+CUST0173,Female,20,Guwahati,Electronics,2026-01-24,2,599,1198,Net Banking,Meena Sharma,East,Wireless Mouse,Delivered,2026-01-19
+CUST0143,Other,59,Pune,Beauty,2026-03-18,5,249,1245,Cash on Delivery,Sanjay Reddy,West,Face Wash,Cancelled,2026-03-16
+CUST0232,Male,45,Coimbatore,Clothing,2026-06-02,2,499,998,Cash on Delivery,Rohan Rao,South,T-Shirt,Shipped,2026-06-01
+CUST0243,Male,23,Bhubaneswar,Electronics,2026-10-08,1,899,899,Net Banking,Rohan Reddy,East,USB Keyboard,Delivered,2026-10-06
+CUST0007,Other,58,Chandigarh,Home & Kitchen,2026-11-03,2,399,798,Net Banking,Arjun Nair,North,Water Bottle,Delivered,2026-10-31
+CUST0198,Female,23,Coimbatore,Clothing,2025-04-17,5,499,2495,Net Banking,Karthik Sharma,South,T-Shirt,Delivered,2025-04-16
+CUST0037,Male,23,Delhi,Electronics,2025-08-07,3,899,2697,UPI,Divya Iyer,North,USB Keyboard,Delivered,2025-08-01
+CUST0125,Other,44,Mumbai,Beauty,2025-06-16,4,299,1196,Credit Card,Rahul Reddy,West,Shampoo,Delivered,2025-06-14
+CUST0250,Female,57,Delhi,Books,2025-06-16,1,299,299,Credit Card,Rohan Singh,North,Novel,Cancelled,2025-06-12
+CUST0133,Male,41,Delhi,Electronics,2025-12-04,1,1499,1499,Credit Card,Deepak Patel,North,Bluetooth Headphones,Delivered,2025-12-02
+CUST0124,Female,63,Patna,Books,2026-05-29,4,699,2796,Cash on Delivery,Vikram Kumar,East,Data Analytics,Delivered,2026-05-23
+CUST0045,Female,24,Hyderabad,Books,2025-06-22,3,299,897,Cash on Delivery,Vikram Iyer,South,Novel,Returned,2025-06-19
+CUST0109,Female,57,Surat,Electronics,2026-03-19,4,1299,5196,Debit Card,Pooja Iyer,West,Power Bank,Shipped,2026-03-16
+CUST0043,Female,55,Chandigarh,Beauty,2026-10-28,5,299,1495,UPI,Priya Rao,North,Shampoo,Delivered,2026-10-23
+CUST0110,Male,22,Hyderabad,Clothing,2025-06-03,3,899,2697,Debit Card,Ananya Singh,South,Kurti,Delivered,2025-05-29
+CUST0055,Female,32,Lucknow,Books,2025-10-21,4,450,1800,UPI,Manoj Gupta,North,Python Basics,Delivered,2025-10-18
+CUST0147,Female,38,Kolkata,Clothing,2026-05-28,1,1299,1299,Debit Card,Kavya Das,East,Jeans,Delivered,2026-05-21
+CUST0032,Other,38,Mumbai,Books,2026-08-14,2,399,798,Net Banking,Manoj Patel,West,Business Studies,Delivered,2026-08-14
+CUST0073,Male,52,Chandigarh,Books,2026-10-23,3,450,1350,UPI,Arjun Das,North,Python Basics,Delivered,2026-10-23
+CUST0071,Female,23,Ahmedabad,Books,2026-09-20,4,699,2796,Cash on Delivery,Rohan Singh,West,Data Analytics,Delivered,2026-09-20
+CUST0216,Male,19,Mumbai,Clothing,2025-05-24,1,499,499,Cash on Delivery,Sneha Gupta,West,T-Shirt,Returned,2025-05-23
+CUST0023,Other,18,Bengaluru,Electronics,2025-04-24,1,2499,2499,UPI,Vikram Singh,South,Smart Watch,Cancelled,2025-04-24
+CUST0177,Female,62,Patna,Clothing,2026-04-18,5,1299,6495,Credit Card,Pooja Das,East,Jeans,Delivered,2026-04-17
+CUST0172,Other,33,Surat,Books,2025-10-20,4,399,1596,Cash on Delivery,Lakshmi Rao,West,Business Studies,Processing,2025-10-15
+CUST0068,Female,53,Chennai,Clothing,2025-03-25,1,1299,1299,UPI,Divya Kumar,South,Jeans,Delivered,2025-03-18
+CUST0210,Female,24,Coimbatore,Home & Kitchen,2026-06-30,5,399,1995,Debit Card,Sanjay Reddy,South,Water Bottle,Processing,2026-06-25
+CUST0218,Male,32,Pune,Home & Kitchen,2026-10-01,4,999,3996,Credit Card,Deepak Kumar,West,Bedsheet,Processing,2026-09-28
+CUST0109,Other,59,Lucknow,Electronics,2025-04-21,4,1499,5996,Cash on Delivery,Ananya Iyer,North,Bluetooth Headphones,Delivered,2025-04-20
+CUST0008,Female,40,Hyderabad,Home & Kitchen,2025-04-02,5,2899,14495,Credit Card,Isha Rao,South,Mixer Grinder,Delivered,2025-03-28
+CUST0131,Female,35,Surat,Home & Kitchen,2026-11-02,1,2899,2899,Cash on Delivery,Rohan Sharma,West,Mixer Grinder,Processing,2026-10-27
+CUST0049,Other,35,Hyderabad,Books,2026-06-22,4,299,1196,UPI,Sanjay Patel,South,Novel,Delivered,2026-06-16
+CUST0057,Male,54,Chennai,Home & Kitchen,2026-06-30,1,399,399,Net Banking,Lakshmi Sharma,South,Water Bottle,Delivered,2026-06-29
+CUST0101,Other,62,Surat,Home & Kitchen,2025-06-28,2,999,1998,Debit Card,Lakshmi Reddy,West,Bedsheet,Delivered,2025-06-25
+CUST0025,Other,57,Kolkata,Beauty,2025-06-29,2,299,598,Credit Card,Ananya Rao,East,Shampoo,Shipped,2025-06-24
+CUST0231,Male,60,Hyderabad,Beauty,2025-01-24,3,499,1497,UPI,Manoj Patel,South,Sunscreen,Returned,2025-01-22
+CUST0153,Other,18,Chennai,Beauty,2025-04-23,4,399,1596,Net Banking,Sneha Nair,South,Moisturizer,Processing,2025-04-23
+CUST0135,Male,24,Bhubaneswar,Electronics,2026-04-16,3,2499,7497,Net Banking,Deepak Patel,East,Smart Watch,Processing,2026-04-09
+CUST0065,Male,40,Guwahati,Home & Kitchen,2026-11-18,5,1599,7995,Net Banking,Sneha Nair,East,Cookware Set,Delivered,2026-11-11
+CUST0106,Female,49,Jaipur,Electronics,2026-03-23,5,1499,7495,UPI,Meena Patel,North,Bluetooth Headphones,Delivered,2026-03-18
+CUST0164,Other,61,Coimbatore,Books,2025-07-03,5,399,1995,Debit Card,Lakshmi Iyer,South,Business Studies,Cancelled,2025-06-29
+CUST0151,Female,30,Guwahati,Electronics,2025-12-19,5,1299,6495,Cash on Delivery,Kavya Iyer,East,Power Bank,Delivered,2025-12-18
+CUST0029,Other,27,Patna,Beauty,2025-10-26,5,399,1995,Debit Card,Aarav Nair,East,Moisturizer,Delivered,2025-10-24
+CUST0004,Male,36,Lucknow,Books,2026-05-20,1,450,450,Debit Card,Manoj Sharma,North,Python Basics,Delivered,2026-05-16
+CUST0065,Female,50,Delhi,Books,2025-10-07,1,550,550,Credit Card,Arjun Singh,North,SQL Guide,Returned,2025-10-05
+CUST0075,Female,40,Mumbai,Clothing,2026-02-14,4,1999,7996,Debit Card,Meena Sharma,West,Jacket,Cancelled,2026-02-13
+CUST0145,Other,26,Bhubaneswar,Clothing,2026-03-06,2,899,1798,UPI,Kavya Singh,East,Kurti,Delivered,2026-03-03
+CUST0140,Female,24,Guwahati,Clothing,2025-11-22,4,1799,7196,Cash on Delivery,Ananya Das,East,Sneakers,Delivered,2025-11-17
+CUST0247,Male,53,Surat,Electronics,2025-05-28,1,899,899,Net Banking,Kavya Nair,West,USB Keyboard,Processing,2025-05-24
+CUST0159,Female,21,Bhubaneswar,Beauty,2026-11-18,4,399,1596,Net Banking,Nithya Gupta,East,Moisturizer,Delivered,2026-11-18
+CUST0022,Other,24,Mumbai,Home & Kitchen,2025-11-01,1,549,549,UPI,Priya Iyer,West,Storage Box,Shipped,2025-10-25
+CUST0180,Male,53,Delhi,Beauty,2026-11-25,2,399,798,Debit Card,Vikram Rao,North,Moisturizer,Delivered,2026-11-23
+CUST0160,Male,18,Chandigarh,Clothing,2026-06-18,1,1799,1799,UPI,Vikram Kumar,North,Sneakers,Delivered,2026-06-17
+CUST0214,Female,21,Mumbai,Electronics,2026-05-13,4,2499,9996,Net Banking,Deepak Nair,West,Smart Watch,Processing,2026-05-11
+CUST0220,Female,27,Guwahati,Electronics,2026-11-08,2,1499,2998,Net Banking,Pooja Kumar,East,Bluetooth Headphones,Delivered,2026-11-05
+CUST0123,Other,24,Coimbatore,Books,2026-11-19,3,399,1197,UPI,Divya Iyer,South,Business Studies,Delivered,2026-11-15
+CUST0209,Male,36,Surat,Beauty,2026-02-03,5,249,1245,UPI,Kavya Patel,West,Face Wash,Shipped,2026-02-03
+CUST0233,Female,64,Mumbai,Beauty,2025-06-17,1,299,299,Net Banking,Sneha Patel,West,Shampoo,Delivered,2025-06-12
+CUST0232,Other,22,Hyderabad,Clothing,2026-11-08,3,1299,3897,Credit Card,Deepak Das,South,Jeans,Delivered,2026-11-03
+CUST0237,Other,48,Patna,Beauty,2026-11-08,5,499,2495,Net Banking,Sanjay Kumar,East,Sunscreen,Shipped,2026-11-06
+CUST0179,Other,40,Bhubaneswar,Books,2025-03-11,4,299,1196,Credit Card,Rohan Gupta,East,Novel,Delivered,2025-03-11
+CUST0171,Other,48,Chennai,Home & Kitchen,2025-04-20,2,399,798,Cash on Delivery,Lakshmi Nair,South,Water Bottle,Processing,2025-04-18
+CUST0016,Male,20,Mumbai,Electronics,2026-09-14,3,899,2697,Debit Card,Pooja Iyer,West,USB Keyboard,Cancelled,2026-09-14
+CUST0097,Other,30,Chandigarh,Clothing,2026-03-29,4,899,3596,Credit Card,Arjun Gupta,North,Kurti,Delivered,2026-03-25
+CUST0023,Other,60,Pune,Electronics,2025-05-24,1,1499,1499,Cash on Delivery,Varun Sharma,West,Bluetooth Headphones,Delivered,2025-05-24
+CUST0048,Male,31,Lucknow,Books,2026-01-01,5,399,1995,Net Banking,Deepak Nair,North,Business Studies,Shipped,2025-12-27
+CUST0113,Male,54,Chennai,Electronics,2025-11-03,5,1499,7495,Credit Card,Kavya Das,South,Bluetooth Headphones,Delivered,2025-11-02
+CUST0006,Female,42,Lucknow,Home & Kitchen,2025-10-23,2,2899,5798,Credit Card,Meena Iyer,North,Mixer Grinder,Delivered,2025-10-22
+CUST0159,Other,25,Guwahati,Books,2026-10-31,3,399,1197,Cash on Delivery,Priya Rao,East,Business Studies,Delivered,2026-10-31
+CUST0086,Male,53,Bhubaneswar,Home & Kitchen,2026-05-22,2,2899,5798,Net Banking,Priya Patel,East,Mixer Grinder,Processing,2026-05-21
+CUST0019,Other,57,Lucknow,Electronics,2025-05-17,4,1299,5196,UPI,Kavya Gupta,North,Power Bank,Processing,2025-05-13
+CUST0130,Female,48,Chandigarh,Home & Kitchen,2025-02-26,1,399,399,Credit Card,Meena Singh,North,Water Bottle,Processing,2025-02-26
+CUST0142,Female,42,Mumbai,Clothing,2026-07-19,4,1999,7996,UPI,Isha Sharma,West,Jacket,Delivered,2026-07-17
+CUST0050,Male,33,Patna,Clothing,2025-01-14,5,499,2495,Net Banking,Rohan Das,East,T-Shirt,Delivered,2025-01-11
+CUST0224,Male,21,Delhi,Clothing,2025-10-17,2,1999,3998,Net Banking,Meena Sharma,North,Jacket,Delivered,2025-10-17
+CUST0034,Female,60,Hyderabad,Electronics,2025-09-17,1,599,599,Debit Card,Pooja Das,South,Wireless Mouse,Delivered,2025-09-14
+CUST0183,Other,36,Coimbatore,Clothing,2025-11-24,3,1799,5397,Cash on Delivery,Divya Singh,South,Sneakers,Delivered,2025-11-23
+CUST0021,Other,32,Ahmedabad,Home & Kitchen,2025-05-11,2,549,1098,Credit Card,Vikram Patel,West,Storage Box,Processing,2025-05-06
+CUST0179,Male,19,Jaipur,Beauty,2025-10-18,3,249,747,UPI,Manoj Nair,North,Face Wash,Delivered,2025-10-12
+CUST0219,Female,19,Lucknow,Beauty,2025-02-18,4,499,1996,Credit Card,Pooja Das,North,Sunscreen,Delivered,2025-02-15
+CUST0170,Other,40,Mumbai,Electronics,2025-09-29,3,1299,3897,Debit Card,Divya Sharma,West,Power Bank,Processing,2025-09-26
+CUST0201,Other,42,Surat,Home & Kitchen,2026-03-15,4,549,2196,Cash on Delivery,Priya Kumar,West,Storage Box,Delivered,2026-03-11
+CUST0034,Other,35,Pune,Electronics,2025-11-04,5,1499,7495,UPI,Aarav Iyer,West,Bluetooth Headphones,Shipped,2025-10-30
+CUST0069,Male,25,Patna,Home & Kitchen,2025-09-30,3,549,1647,UPI,Karthik Gupta,East,Storage Box,Delivered,2025-09-28
+CUST0120,Female,58,Mumbai,Books,2025-03-02,4,550,2200,Net Banking,Priya Singh,West,SQL Guide,Delivered,2025-03-01
+CUST0113,Female,34,Kolkata,Beauty,2026-10-10,2,399,798,Net Banking,Ananya Iyer,East,Moisturizer,Delivered,2026-10-08
+CUST0030,Other,50,Jaipur,Beauty,2025-02-15,3,1199,3597,Debit Card,Priya Patel,North,Perfume,Delivered,2025-02-12
+CUST0174,Other,20,Kolkata,Books,2025-04-23,3,550,1650,UPI,Sneha Rao,East,SQL Guide,Delivered,2025-04-22
+CUST0053,Female,61,Jaipur,Beauty,2025-10-19,4,249,996,Net Banking,Rohan Gupta,North,Face Wash,Delivered,2025-10-17
+CUST0250,Female,36,Patna,Books,2026-01-13,2,450,900,Credit Card,Kavya Singh,East,Python Basics,Delivered,2026-01-13
+CUST0156,Other,63,Delhi,Books,2025-08-15,3,299,897,UPI,Vikram Singh,North,Novel,Processing,2025-08-09
+CUST0196,Male,54,Coimbatore,Books,2026-03-06,5,299,1495,Net Banking,Rahul Kumar,South,Novel,Processing,2026-03-05
+CUST0169,Female,38,Chandigarh,Home & Kitchen,2025-10-31,5,399,1995,Debit Card,Deepak Rao,North,Water Bottle,Delivered,2025-10-28
+CUST0081,Female,64,Coimbatore,Beauty,2025-12-28,1,299,299,Cash on Delivery,Lakshmi Reddy,South,Shampoo,Cancelled,2025-12-27
+CUST0202,Other,26,Coimbatore,Books,2026-11-24,4,550,2200,Debit Card,Kavya Reddy,South,SQL Guide,Shipped,2026-11-22
+CUST0031,Female,50,Patna,Clothing,2026-10-13,4,1799,7196,Cash on Delivery,Rahul Das,East,Sneakers,Cancelled,2026-10-10
+CUST0031,Other,63,Jaipur,Beauty,2025-02-10,2,249,498,Credit Card,Kavya Iyer,North,Face Wash,Delivered,2025-02-04
+CUST0132,Female,40,Jaipur,Clothing,2025-09-09,5,1999,9995,Debit Card,Deepak Das,North,Jacket,Delivered,2025-09-05
+CUST0019,Female,58,Delhi,Beauty,2026-05-06,3,499,1497,Net Banking,Sneha Nair,North,Sunscreen,Processing,2026-05-04
+CUST0230,Other,41,Jaipur,Beauty,2026-03-28,3,499,1497,Net Banking,Aarav Gupta,North,Sunscreen,Delivered,2026-03-26
+CUST0060,Female,21,Kolkata,Books,2026-08-23,5,299,1495,Cash on Delivery,Divya Nair,East,Novel,Delivered,2026-08-17
+CUST0245,Other,64,Bhubaneswar,Clothing,2025-10-17,5,1999,9995,Debit Card,Arjun Sharma,East,Jacket,Delivered,2025-10-12
+CUST0074,Female,32,Chennai,Clothing,2026-09-14,3,899,2697,Debit Card,Karthik Nair,South,Kurti,Cancelled,2026-09-13
+CUST0053,Male,19,Chennai,Books,2026-07-08,5,450,2250,UPI,Nithya Rao,South,Python Basics,Delivered,2026-07-05
+CUST0073,Other,46,Bhubaneswar,Books,2025-10-31,4,550,2200,UPI,Varun Das,East,SQL Guide,Processing,2025-10-30
+CUST0127,Male,35,Surat,Electronics,2025-08-17,1,2499,2499,Net Banking,Karthik Kumar,West,Smart Watch,Delivered,2025-08-16
+CUST0117,Other,62,Patna,Home & Kitchen,2025-04-18,4,2899,11596,Net Banking,Deepak Kumar,East,Mixer Grinder,Delivered,2025-04-13
+CUST0063,Female,32,Delhi,Clothing,2025-06-12,4,899,3596,Cash on Delivery,Arjun Gupta,North,Kurti,Processing,2025-06-05
+CUST0051,Other,65,Bhubaneswar,Clothing,2025-03-17,4,499,1996,Credit Card,Rahul Rao,East,T-Shirt,Shipped,2025-03-10
+CUST0108,Female,58,Chennai,Books,2026-05-13,3,550,1650,Credit Card,Karthik Gupta,South,SQL Guide,Cancelled,2026-05-11
+CUST0126,Female,52,Guwahati,Beauty,2025-08-14,1,299,299,Debit Card,Sanjay Gupta,East,Shampoo,Returned,2025-08-13
+CUST0084,Male,29,Surat,Beauty,2025-12-28,1,299,299,Cash on Delivery,Meena Das,West,Shampoo,Processing,2025-12-22
+CUST0176,Female,35,Surat,Books,2025-03-09,4,550,2200,Debit Card,Meena Sharma,West,SQL Guide,Delivered,2025-03-04
+CUST0208,Female,34,Surat,Electronics,2025-08-18,4,2499,9996,UPI,Manoj Das,West,Smart Watch,Shipped,2025-08-13
+CUST0105,Male,52,Guwahati,Clothing,2026-09-23,5,499,2495,Net Banking,Meena Gupta,East,T-Shirt,Delivered,2026-09-18
+CUST0206,Other,39,Delhi,Home & Kitchen,2026-11-02,1,549,549,Debit Card,Sanjay Kumar,North,Storage Box,Delivered,2026-11-02
+CUST0215,Other,32,Bengaluru,Home & Kitchen,2025-12-12,3,399,1197,Credit Card,Nithya Das,South,Water Bottle,Delivered,2025-12-06
+CUST0217,Male,50,Delhi,Beauty,2025-06-14,1,499,499,Credit Card,Aarav Rao,North,Sunscreen,Delivered,2025-06-10
+CUST0070,Other,43,Chennai,Clothing,2025-03-21,1,899,899,Cash on Delivery,Lakshmi Das,South,Kurti,Delivered,2025-03-20
+CUST0191,Male,24,Delhi,Books,2026-09-17,2,399,798,Cash on Delivery,Nithya Gupta,North,Business Studies,Processing,2026-09-13
+CUST0071,Male,34,Lucknow,Books,2025-11-01,4,399,1596,Cash on Delivery,Manoj Reddy,North,Business Studies,Delivered,2025-10-26
+CUST0073,Male,42,Guwahati,Electronics,2026-01-18,4,899,3596,Net Banking,Nithya Rao,East,USB Keyboard,Delivered,2026-01-17
+CUST0198,Female,48,Chandigarh,Books,2025-12-09,3,450,1350,UPI,Meena Nair,North,Python Basics,Processing,2025-12-07
+CUST0054,Male,23,Jaipur,Clothing,2026-05-03,5,1999,9995,Cash on Delivery,Isha Gupta,North,Jacket,Delivered,2026-04-30
+CUST0080,Male,38,Guwahati,Books,2025-01-10,4,299,1196,Net Banking,Rohan Patel,East,Novel,Shipped,2025-01-06
+CUST0081,Female,63,Surat,Beauty,2025-03-26,5,1199,5995,UPI,Meena Singh,West,Perfume,Delivered,2025-03-25
+CUST0194,Other,65,Pune,Electronics,2026-03-26,2,1499,2998,Cash on Delivery,Aarav Patel,West,Bluetooth Headphones,Delivered,2026-03-25
+CUST0161,Male,65,Pune,Books,2025-01-14,4,399,1596,Debit Card,Deepak Nair,West,Business Studies,Delivered,2025-01-10
+CUST0158,Other,28,Patna,Clothing,2025-08-03,5,899,4495,Debit Card,Sneha Gupta,East,Kurti,Delivered,2025-07-29
+CUST0054,Male,51,Surat,Beauty,2026-03-05,3,249,747,UPI,Rohan Patel,West,Face Wash,Delivered,2026-03-03
+CUST0180,Other,24,Lucknow,Books,2025-04-07,3,399,1197,Net Banking,Vikram Reddy,North,Business Studies,Shipped,2025-04-07
+CUST0090,Female,58,Chennai,Electronics,2025-10-25,3,1499,4497,Debit Card,Nithya Reddy,South,Bluetooth Headphones,Shipped,2025-10-19
+CUST0240,Other,59,Guwahati,Clothing,2025-06-07,5,499,2495,Debit Card,Karthik Rao,East,T-Shirt,Processing,2025-06-06
+CUST0145,Other,55,Hyderabad,Beauty,2026-09-03,5,299,1495,Net Banking,Lakshmi Patel,South,Shampoo,Returned,2026-08-30
+CUST0044,Male,23,Pune,Books,2025-06-25,2,550,1100,Debit Card,Aarav Reddy,West,SQL Guide,Cancelled,2025-06-18
+CUST0036,Female,60,Delhi,Beauty,2026-05-29,3,299,897,Cash on Delivery,Deepak Nair,North,Shampoo,Delivered,2026-05-28
+CUST0181,Female,51,Surat,Home & Kitchen,2026-09-15,1,549,549,Debit Card,Isha Singh,West,Storage Box,Returned,2026-09-12
+CUST0144,Other,34,Coimbatore,Electronics,2026-11-04,4,1299,5196,Debit Card,Manoj Nair,South,Power Bank,Delivered,2026-10-30
+CUST0187,Other,53,Ahmedabad,Clothing,2025-07-03,3,1999,5997,Debit Card,Kavya Reddy,West,Jacket,Delivered,2025-07-03
+CUST0151,Male,41,Chennai,Home & Kitchen,2026-09-18,1,549,549,Debit Card,Divya Singh,South,Storage Box,Delivered,2026-09-14
+CUST0012,Other,21,Surat,Books,2026-09-22,4,450,1800,Cash on Delivery,Karthik Iyer,West,Python Basics,Delivered,2026-09-15
+CUST0095,Other,27,Delhi,Clothing,2026-03-07,1,1299,1299,UPI,Aarav Gupta,North,Jeans,Delivered,2026-03-06
+CUST0220,Male,59,Kolkata,Books,2026-11-25,3,450,1350,Credit Card,Nithya Iyer,East,Python Basics,Cancelled,2026-11-20
+CUST0241,Other,60,Kolkata,Electronics,2026-05-31,2,599,1198,UPI,Sanjay Das,East,Wireless Mouse,Processing,2026-05-29
+CUST0012,Male,62,Coimbatore,Books,2026-10-13,2,399,798,Net Banking,Karthik Gupta,South,Business Studies,Delivered,2026-10-13
+CUST0088,Other,23,Kolkata,Books,2025-05-01,1,399,399,UPI,Manoj Gupta,East,Business Studies,Delivered,2025-04-30
+CUST0152,Male,31,Hyderabad,Home & Kitchen,2025-09-14,1,999,999,Credit Card,Aarav Patel,South,Bedsheet,Processing,2025-09-10
+CUST0014,Male,35,Hyderabad,Clothing,2026-03-03,3,1799,5397,Debit Card,Sanjay Iyer,South,Sneakers,Processing,2026-02-28
+CUST0076,Female,23,Bengaluru,Beauty,2026-01-13,5,299,1495,Net Banking,Karthik Nair,South,Shampoo,Processing,2026-01-08
+CUST0010,Male,52,Pune,Books,2025-12-26,4,550,2200,Net Banking,Varun Das,West,SQL Guide,Delivered,2025-12-22
+CUST0132,Male,47,Kolkata,Home & Kitchen,2026-06-16,1,2899,2899,Cash on Delivery,Vikram Iyer,East,Mixer Grinder,Delivered,2026-06-14
+CUST0145,Male,38,Patna,Electronics,2025-06-18,1,2499,2499,Debit Card,Sanjay Gupta,East,Smart Watch,Delivered,2025-06-12
+CUST0234,Male,47,Jaipur,Books,2026-04-02,1,550,550,Cash on Delivery,Sneha Iyer,North,SQL Guide,Shipped,2026-03-26
+CUST0214,Other,41,Surat,Books,2026-12-02,4,699,2796,Credit Card,Meena Iyer,West,Data Analytics,Delivered,2026-11-26
+CUST0110,Female,55,Chandigarh,Electronics,2025-06-24,5,1499,7495,Net Banking,Karthik Gupta,North,Bluetooth Headphones,Cancelled,2025-06-20
+CUST0034,Male,37,Bengaluru,Clothing,2026-02-12,4,899,3596,Credit Card,Rohan Sharma,South,Kurti,Delivered,2026-02-10
+CUST0078,Male,33,Bengaluru,Clothing,2025-09-10,1,1999,1999,Debit Card,Divya Kumar,South,Jacket,Shipped,2025-09-08
+CUST0041,Female,53,Chandigarh,Beauty,2026-11-22,4,399,1596,Credit Card,Sneha Kumar,North,Moisturizer,Processing,2026-11-16
+CUST0033,Female,38,Chandigarh,Home & Kitchen,2026-02-09,5,999,4995,Net Banking,Rohan Patel,North,Bedsheet,Delivered,2026-02-08
+CUST0227,Male,41,Jaipur,Home & Kitchen,2025-01-08,5,1599,7995,Credit Card,Pooja Patel,North,Cookware Set,Cancelled,2025-01-02
+CUST0049,Female,45,Coimbatore,Electronics,2026-11-03,4,2499,9996,Debit Card,Priya Reddy,South,Smart Watch,Delivered,2026-11-01
+CUST0173,Female,44,Guwahati,Clothing,2026-12-01,4,1299,5196,UPI,Isha Sharma,East,Jeans,Delivered,2026-11-30
+CUST0168,Male,38,Kolkata,Clothing,2026-02-05,5,1799,8995,Cash on Delivery,Sanjay Sharma,East,Sneakers,Delivered,2026-01-29
+CUST0078,Other,58,Mumbai,Electronics,2026-06-04,4,1299,5196,Debit Card,Kavya Iyer,West,Power Bank,Processing,2026-05-30
+CUST0202,Other,42,Kolkata,Electronics,2025-12-16,1,1499,1499,Net Banking,Ananya Das,East,Bluetooth Headphones,Delivered,2025-12-12
+CUST0013,Male,25,Surat,Beauty,2025-02-26,3,499,1497,Debit Card,Manoj Iyer,West,Sunscreen,Delivered,2025-02-21
+CUST0139,Female,40,Kolkata,Beauty,2025-12-03,4,249,996,Net Banking,Karthik Patel,East,Face Wash,Shipped,2025-11-29
+CUST0188,Other,43,Lucknow,Clothing,2026-07-03,1,1299,1299,Credit Card,Priya Rao,North,Jeans,Delivered,2026-07-02
+CUST0229,Female,62,Surat,Books,2026-08-13,5,550,2750,Debit Card,Karthik Singh,West,SQL Guide,Delivered,2026-08-06
+CUST0038,Female,50,Kolkata,Electronics,2026-03-15,3,2499,7497,Debit Card,Pooja Kumar,East,Smart Watch,Delivered,2026-03-09
+CUST0248,Other,34,Chandigarh,Home & Kitchen,2026-07-10,5,549,2745,UPI,Lakshmi Reddy,North,Storage Box,Shipped,2026-07-07
+CUST0056,Other,62,Guwahati,Clothing,2026-11-19,5,899,4495,Credit Card,Kavya Iyer,East,Kurti,Shipped,2026-11-19
+CUST0002,Male,44,Patna,Clothing,2026-04-24,3,899,2697,Credit Card,Kavya Reddy,East,Kurti,Delivered,2026-04-19
+CUST0057,Female,64,Lucknow,Books,2026-03-12,5,399,1995,Cash on Delivery,Rahul Gupta,North,Business Studies,Delivered,2026-03-07
+CUST0088,Female,27,Lucknow,Beauty,2026-07-02,2,499,998,Debit Card,Rohan Singh,North,Sunscreen,Shipped,2026-06-30
+CUST0170,Other,49,Mumbai,Books,2025-08-06,1,699,699,Debit Card,Varun Kumar,West,Data Analytics,Delivered,2025-08-01
+CUST0008,Other,28,Surat,Books,2026-03-24,5,699,3495,UPI,Arjun Gupta,West,Data Analytics,Returned,2026-03-18
+CUST0061,Male,42,Guwahati,Books,2026-02-13,1,450,450,UPI,Sanjay Rao,East,Python Basics,Delivered,2026-02-10
+CUST0222,Other,44,Bhubaneswar,Home & Kitchen,2026-09-10,4,399,1596,Debit Card,Ananya Das,East,Water Bottle,Delivered,2026-09-06
+CUST0129,Female,32,Lucknow,Beauty,2025-10-28,4,499,1996,Credit Card,Nithya Rao,North,Sunscreen,Delivered,2025-10-21
+CUST0001,Female,59,Ahmedabad,Clothing,2026-08-24,4,499,1996,Cash on Delivery,Nithya Singh,West,T-Shirt,Returned,2026-08-18
+CUST0159,Other,57,Chennai,Books,2026-08-14,5,450,2250,Debit Card,Meena Patel,South,Python Basics,Cancelled,2026-08-08
+CUST0146,Female,19,Bengaluru,Books,2026-06-11,5,399,1995,Credit Card,Isha Kumar,South,Business Studies,Cancelled,2026-06-08
+CUST0186,Female,63,Ahmedabad,Clothing,2025-10-29,2,899,1798,Credit Card,Meena Patel,West,Kurti,Cancelled,2025-10-28
+CUST0063,Male,29,Surat,Beauty,2026-09-16,1,1199,1199,Credit Card,Pooja Nair,West,Perfume,Cancelled,2026-09-11
+CUST0185,Other,20,Coimbatore,Beauty,2026-01-31,4,1199,4796,Debit Card,Rahul Sharma,South,Perfume,Processing,2026-01-30
+CUST0113,Female,43,Delhi,Electronics,2026-06-15,4,2499,9996,UPI,Isha Sharma,North,Smart Watch,Delivered,2026-06-08
+CUST0217,Male,64,Jaipur,Clothing,2026-11-09,4,899,3596,Credit Card,Karthik Gupta,North,Kurti,Delivered,2026-11-04
+CUST0068,Other,62,Pune,Electronics,2025-09-12,4,899,3596,Cash on Delivery,Lakshmi Singh,West,USB Keyboard,Delivered,2025-09-08
+CUST0180,Female,56,Guwahati,Electronics,2026-06-23,2,1499,2998,Debit Card,Karthik Gupta,East,Bluetooth Headphones,Delivered,2026-06-19
+CUST0079,Other,37,Patna,Beauty,2025-06-10,3,499,1497,Debit Card,Ananya Gupta,East,Sunscreen,Delivered,2025-06-08
