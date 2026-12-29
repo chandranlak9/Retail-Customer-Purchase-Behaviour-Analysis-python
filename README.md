@@ -1,2 +1,10 @@
 # Retail-Customer-Purchase-Behaviour-Analysis-python
-Customer behaviour analysis completed using purchase frequency and average spending.Monthly and weekday/weekend purchase trends identified through visualizations.Customers segmented into High, Medium, and Low value groups.Business insights and recommendations provided based on the analysis.
+1. Customer Behaviour Analysis Report.
+2. Customer Purchase Frequency Analysis.
+3. Customer Segmentation.
+4. Product Category Performance Analysis.
+5. Monthly Purchase Trend Analysis.
+6. Customer Spending Pattern Insights.
+7. Weekday vs Weekend Sales Analysis.
+8. Identification of Declining Customer Activity.
+9. Business Insights through Data Visualization.
